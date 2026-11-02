@@ -1,0 +1,28 @@
+# Roblox Studio e temporários
+*.rbxl.lock
+*.rbxlx.lock
+*.tmp
+*.temp
+*.bak
+*.autosave
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Segredos e ambiente
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.*
+credentials.*
+
+# Logs e exportações privadas
+*.log
+player-data/
+datastore-export/
