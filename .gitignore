@@ -11,6 +11,10 @@
 Thumbs.db
 .idea/
 .vscode/
+.export-venv/
+tools/_vendor/
+.pip-tmp/
+__pycache__/
 
 # Segredos e ambiente
 .env

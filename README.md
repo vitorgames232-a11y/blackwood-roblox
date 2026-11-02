@@ -23,6 +23,7 @@ BLACKWOOD é um FPS cooperativo de terror e sobrevivência para Roblox. Até oit
 
 ## Documentação
 
+- [Exportação integral, código e restauração](EXPORT.md)
 - [Estado atual e escopo](docs/01-estado-atual.md)
 - [Loop de jogo e regras](docs/02-gameplay.md)
 - [Arquitetura técnica](docs/03-arquitetura.md)
@@ -45,9 +46,20 @@ BLACKWOOD é um FPS cooperativo de terror e sobrevivência para Roblox. Até oit
 5. Identidade própria: BLACKWOOD usa referências do gênero, mas mantém nome, mundo, interface e criaturas originais.
 6. Desempenho para oito jogadores: limite de inimigos ativos, VFX controlado e iluminação localizada.
 
+## Código e cópia do Place
+
+O repositório privado agora contém duas representações complementares do projeto auditado:
+
+- `place/BLACKWOOD_SOBREVIVA_AO_APOCALIPSE.rbxl`: cópia integral restaurável do Place;
+- `src/exported-place/`: todos os 392 `Script`, `LocalScript` e `ModuleScript` em arquivos `.luau` legíveis;
+- `src/_manifest.json`: caminho original no DataModel, classe, referent, tamanho e hash de cada script;
+- `tools/export_rbxl_scripts.py`: extrator reproduzível que lê o `.rbxl` sem executar código do jogo.
+
+A cópia foi gerada em 1 de novembro de 2026 e validada pela contagem exata de 120 Scripts de servidor, 79 LocalScripts e 193 ModuleScripts. Consulte [EXPORT.md](EXPORT.md) para hashes, restauração e limitações.
+
 ## Fonte de verdade
 
-O jogo continua sendo mantido dentro do Roblox Studio. Este repositório documenta o estado auditado; ele não substitui automaticamente os scripts do Place. Quando um número divergir entre esta documentação e um ModuleScript do Studio, o módulo em execução é a fonte técnica até que a divergência seja reconciliada e registrada no changelog.
+O jogo ao vivo continua sendo mantido dentro do Roblox Studio. A cópia e os fontes deste repositório são um snapshot versionado, não uma sincronização automática. Quando um número divergir entre a documentação e um ModuleScript do Place publicado, o módulo em execução é a fonte técnica até que a divergência seja reconciliada e registrada no changelog.
 
 ## Licenciamento
 

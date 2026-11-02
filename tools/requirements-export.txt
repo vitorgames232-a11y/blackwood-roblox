@@ -1,0 +1,4 @@
+# Python 3.14+ already includes Zstandard as compression.zstd.
+# Install these only when processing older LZ4 files or using Python 3.13-.
+lz4==4.4.5
+zstandard==0.25.0; python_version < "3.14"

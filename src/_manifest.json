@@ -1,0 +1,3549 @@
+{
+  "format_version": 1,
+  "place_file": "BLACKWOOD_SOBREVIVA_AO_APOCALIPSE.rbxl",
+  "place_sha256": "2b63accf1ad74ec5874ad639dab575a12141b1921bc497f1f73ef63fbc1ce582",
+  "chunk_counts": {
+    "END": 1,
+    "INST": 167,
+    "PRNT": 1,
+    "PROP": 3385,
+    "SSTR": 1
+  },
+  "script_counts": {
+    "LocalScript": 79,
+    "ModuleScript": 193,
+    "Script": 120
+  },
+  "script_total": 392,
+  "source_bytes_total": 4616881,
+  "scripts": [
+    {
+      "class": "ModuleScript",
+      "name": "AN PEQ",
+      "referent": 26280,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/AN PEQ",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/AN PEQ__26280.module.luau",
+      "source_bytes": 1057,
+      "source_sha256": "8e27369fefd12e46cf8627e74a8929e71b28284e744e3f0b233cf6d36a2caebd"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Acog",
+      "referent": 26269,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Acog",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Acog__26269.module.luau",
+      "source_bytes": 1061,
+      "source_sha256": "1c0d7e1b04632543474018deded44f52c4cb7ebe8a7fbaf362baaf7a94ad383e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Aimpoint",
+      "referent": 26283,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Aimpoint",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Aimpoint__26283.module.luau",
+      "source_bytes": 1059,
+      "source_sha256": "81dd9f7a4c38833bbb7420a3bc16c5ec4df75896daf6d79ad55d4cdc89d05c1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Angled Grip",
+      "referent": 26275,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Angled Grip",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Angled Grip__26275.module.luau",
+      "source_bytes": 1073,
+      "source_sha256": "d0b440dc61acdbb9340c1585a2dfc2266c43d947ce43cd00636aae274af676b4"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Base",
+      "referent": 26276,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Base",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Base__26276.module.luau",
+      "source_bytes": 1059,
+      "source_sha256": "81dd9f7a4c38833bbb7420a3bc16c5ec4df75896daf6d79ad55d4cdc89d05c1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Bipod",
+      "referent": 26281,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Bipod",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Bipod__26281.module.luau",
+      "source_bytes": 1058,
+      "source_sha256": "b397614186466b2c4a6049dec9b7eb7365e23cb7362caf37748bbb45873613f2"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Compensator",
+      "referent": 26272,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Compensator",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Compensator__26272.module.luau",
+      "source_bytes": 1067,
+      "source_sha256": "b684de509e025ca3f49fc850465c8efafe6c9b6b777506b50b228d57896c82d0"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "EOTech",
+      "referent": 26267,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/EOTech",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/EOTech__26267.module.luau",
+      "source_bytes": 1059,
+      "source_sha256": "81dd9f7a4c38833bbb7420a3bc16c5ec4df75896daf6d79ad55d4cdc89d05c1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Flash Hider",
+      "referent": 26271,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Flash Hider",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Flash Hider__26271.module.luau",
+      "source_bytes": 1058,
+      "source_sha256": "b5e4824b9e1132c3262ffb64547826932c35dead86306efe17077949579b20f9"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Flashlight",
+      "referent": 26279,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Flashlight",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Flashlight__26279.module.luau",
+      "source_bytes": 1058,
+      "source_sha256": "dc32c635717380f25dcce0582c640aa178fadb88eabf7612cdf70aea85ed7f46"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Laser",
+      "referent": 26277,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Laser",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Laser__26277.module.luau",
+      "source_bytes": 1066,
+      "source_sha256": "0d8ef5d98d2d2f03c22c4c4081d7bcb6ac13079fd989b2e9c1a0f40456b3f0c9"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Muzzle Brake",
+      "referent": 26273,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Muzzle Brake",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Muzzle Brake__26273.module.luau",
+      "source_bytes": 1071,
+      "source_sha256": "e004d3b6c15721c0f71c80b1f92758ca049471dd71afbfc2e1aac10a145bc9c3"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "PM II",
+      "referent": 26282,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/PM II",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/PM II__26282.module.luau",
+      "source_bytes": 1061,
+      "source_sha256": "c1fd5afbebb46986f567e3a3772c3edbc90eaca83244c9853edc5207c50cbf67"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Reflex",
+      "referent": 26268,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Reflex",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Reflex__26268.module.luau",
+      "source_bytes": 1059,
+      "source_sha256": "81dd9f7a4c38833bbb7420a3bc16c5ec4df75896daf6d79ad55d4cdc89d05c1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Suppressor",
+      "referent": 26270,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Suppressor",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Suppressor__26270.module.luau",
+      "source_bytes": 1076,
+      "source_sha256": "9d716a3153cf459517b4860a4966a150e05d44754f9dd12f69326924ced1acff"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "TA33 Acog",
+      "referent": 26278,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/TA33 Acog",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/TA33 Acog__26278.module.luau",
+      "source_bytes": 1061,
+      "source_sha256": "03d144a2adb6c46e8965f01ce0c54cba0e9e6a0e9f58130dd6fbfb071ec035e0"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Vertical Grip",
+      "referent": 26274,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/AttModules/Vertical Grip",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Vertical Grip__26274.module.luau",
+      "source_bytes": 1073,
+      "source_sha256": "746c9cb049da6f5af74bd95ad0ca660fb64df5ad75802f345dfe58d34f3325ea"
+    },
+    {
+      "class": "LocalScript",
+      "name": "TeamTag",
+      "referent": 25339,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/Essential/TeamTag",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/TeamTag__25339.client.luau",
+      "source_bytes": 943,
+      "source_sha256": "3651114b997d35bd6feeb32b40292986f0457ceb3d95b8614e3f9ebcc77a1d6e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "CombatLog",
+      "referent": 26153,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/GameRules/CombatLog",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/CombatLog__26153.module.luau",
+      "source_bytes": 41,
+      "source_sha256": "d141ef151b28a33f76f949eae504ecbaf2d783506e65a0b8cfc74ea9a6fcb399"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Config",
+      "referent": 26152,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/GameRules/Config",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Config__26152.module.luau",
+      "source_bytes": 4018,
+      "source_sha256": "a64f0295a59ed8a6c54d317a02bb8fceb5e993ffb7fc64be9a2e420bdedabb0c"
+    },
+    {
+      "class": "Script",
+      "name": "Damage",
+      "referent": 26299,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/GrenadeModels/Flashbang/Grenade/Damage",
+      "file": "exported-place/ReplicatedStorage__24773/Script/Damage__26299.server.luau",
+      "source_bytes": 4036,
+      "source_sha256": "7cbb44473df22a90f2c136f784dfc8acafb40afda1abcf314dc74eb5d08298dc"
+    },
+    {
+      "class": "LocalScript",
+      "name": "Bang",
+      "referent": 26303,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/GrenadeModels/Flashbang/Grenade/Damage/Bangson/Bang",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/Bang__26303.client.luau",
+      "source_bytes": 901,
+      "source_sha256": "b80b9a033b2a3b64717cf83c1b8c85a11e7c85d0435828a2697052c650be0fff"
+    },
+    {
+      "class": "LocalScript",
+      "name": "Stun",
+      "referent": 26304,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/GrenadeModels/Flashbang/Grenade/Damage/Bangson/Stun",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/Stun__26304.client.luau",
+      "source_bytes": 901,
+      "source_sha256": "84a53508d30caa4557cc3a11c2f2563a5c81c37dc45a72a04cdac1063bd21551"
+    },
+    {
+      "class": "Script",
+      "name": "Damage",
+      "referent": 26316,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/GrenadeModels/M18/Grenade/Damage",
+      "file": "exported-place/ReplicatedStorage__24773/Script/Damage__26316.server.luau",
+      "source_bytes": 341,
+      "source_sha256": "4784cc1d86168af096ce8bc30dc801c10560bd13b04c6953f73a6819c8a742d0"
+    },
+    {
+      "class": "Script",
+      "name": "Damage",
+      "referent": 26325,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/GrenadeModels/M67/Grenade/Damage",
+      "file": "exported-place/ReplicatedStorage__24773/Script/Damage__26325.server.luau",
+      "source_bytes": 2378,
+      "source_sha256": "092e5ec13c674abf7cd36c806b7f4d7c0f6513f4a59f109df5176ae0abca3b81"
+    },
+    {
+      "class": "LocalScript",
+      "name": "CLS",
+      "referent": 26146,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/HUD/CombatLog/CLS",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/CLS__26146.client.luau",
+      "source_bytes": 495,
+      "source_sha256": "6016a5862daa098148894f8404d6916db9bacae93841e66f39357badd844bd53"
+    },
+    {
+      "class": "LocalScript",
+      "name": "GPS",
+      "referent": 25634,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/HUD/GPShud/GPS",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/GPS__25634.client.luau",
+      "source_bytes": 5147,
+      "source_sha256": "5d42e6f94abd6e55580ee75540da0613072c6e3dfc2dfc4f5bc451e89c76bb1a"
+    },
+    {
+      "class": "LocalScript",
+      "name": "FomeSede",
+      "referent": 25773,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/HUD/StatusUI/FomeSede",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/FomeSede__25773.client.luau",
+      "source_bytes": 3078,
+      "source_sha256": "6bbd68371cc58bd76801df32064afb892e562b3ebc1319b126f81c0df4d9b5b1"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BLACKWOOD_HUDController",
+      "referent": 25912,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/HUD/StatusUI/GunHUD/BLACKWOOD_HUDController",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/BLACKWOOD_HUDController__25912.client.luau",
+      "source_bytes": 16951,
+      "source_sha256": "c35cba5172f816774929d6b5472c91b632081cb8a79a263ab4a907e8c706b8f2"
+    },
+    {
+      "class": "LocalScript",
+      "name": "LocalScript",
+      "referent": 25914,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/HUD/StatusUI/InteractionMenu/LocalScript",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/LocalScript__25914.client.luau",
+      "source_bytes": 348,
+      "source_sha256": "2ba6e1193455cf30bc9dcce866d38064178a2206eabe9cc1ca7ae816e1df495b"
+    },
+    {
+      "class": "LocalScript",
+      "name": "Main",
+      "referent": 25784,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/HUD/StatusUI/Main",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/Main__25784.client.luau",
+      "source_bytes": 20572,
+      "source_sha256": "97717aa4a9c83dae6e6665d60bc3d831c5a20ca720167499558e1d46cea51061"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MedicateHandler",
+      "referent": 26134,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/HUD/StatusUI/Medic_Sys/MedicateHandler",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/MedicateHandler__26134.client.luau",
+      "source_bytes": 17179,
+      "source_sha256": "bf43d78c1e3ab0b93c4186d1857acb8c563e780d52d85641b7d0975b36f99cc2"
+    },
+    {
+      "class": "LocalScript",
+      "name": "Old",
+      "referent": 25772,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/HUD/StatusUI/Old/Old",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/Old__25772.client.luau",
+      "source_bytes": 15630,
+      "source_sha256": "c35e9d123168798a57ba179ad91cacc9bd0add805c2067db4b879959c6be5874"
+    },
+    {
+      "class": "LocalScript",
+      "name": "Stances",
+      "referent": 25664,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/HUD/StatusUI/Stances",
+      "file": "exported-place/ReplicatedStorage__24773/LocalScript/Stances__25664.client.luau",
+      "source_bytes": 7469,
+      "source_sha256": "f02fb9bc3150ac07019adf25641dd2e2cc5e5689c02146352c56a8d09c7ced0c"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Hitmarker",
+      "referent": 26288,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/Modules/Hitmarker",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Hitmarker__26288.module.luau",
+      "source_bytes": 32763,
+      "source_sha256": "edc097b22b4fee5e397128e3b840886d9b3f209f91a82ed1bff571bd22b04976"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Ragdoll",
+      "referent": 26287,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/Modules/Ragdoll",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Ragdoll__26287.module.luau",
+      "source_bytes": 10419,
+      "source_sha256": "c15d09f943e49f2e29884af8bd101b5ee428562b36cc89b197e6352c69278256"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Spring",
+      "referent": 26286,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/Modules/Spring",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Spring__26286.module.luau",
+      "source_bytes": 3055,
+      "source_sha256": "a140b3f87405c908ce8404123bf8531e5ee2096d4943c0ba9817a4f447b1f0e7"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Thread",
+      "referent": 26289,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/Modules/Thread",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Thread__26289.module.luau",
+      "source_bytes": 585,
+      "source_sha256": "a6922e8f6bdc94f895b26d82f01ac084dd0acd65d5dceface421d8eec4fd854d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Utilities",
+      "referent": 26285,
+      "data_model_path": "ReplicatedStorage/ACS_Engine/Modules/Utilities",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/Utilities__26285.module.luau",
+      "source_bytes": 1024,
+      "source_sha256": "d28b7b5b4fe501e6b92810c5e09ebf3046f1e9844ee09329087c5bcca7067267"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_HobgoblinCatalog",
+      "referent": 26508,
+      "data_model_path": "ReplicatedStorage/BLACKWOOD_HobgoblinCatalog",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/BLACKWOOD_HobgoblinCatalog__26508.module.luau",
+      "source_bytes": 16300,
+      "source_sha256": "03885349e29d2d28b878e99e9fced9e2759c4e42c8800f0ae77eb31fbf593c57"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_WeaponCatalog",
+      "referent": 26507,
+      "data_model_path": "ReplicatedStorage/BLACKWOOD_WeaponCatalog",
+      "file": "exported-place/ReplicatedStorage__24773/ModuleScript/BLACKWOOD_WeaponCatalog__26507.module.luau",
+      "source_bytes": 2116,
+      "source_sha256": "8f8cd219e8b1882aba8f24dbf458229a43507fbc61c37f66a9646a51cccdb4c1"
+    },
+    {
+      "class": "Script",
+      "name": "ACSWeaponPoseServer",
+      "referent": 26516,
+      "data_model_path": "ServerScriptService/ACSWeaponPoseServer",
+      "file": "exported-place/ServerScriptService__26511/Script/ACSWeaponPoseServer__26516.server.luau",
+      "source_bytes": 2734,
+      "source_sha256": "e015db097043a7976ff0029ba9a1871e99483fd550ca6b944baadffec365f577"
+    },
+    {
+      "class": "Script",
+      "name": "ACS_Server",
+      "referent": 26527,
+      "data_model_path": "ServerScriptService/ACS_Server",
+      "file": "exported-place/ServerScriptService__26511/Script/ACS_Server__26527.server.luau",
+      "source_bytes": 39058,
+      "source_sha256": "85a445e02457d5b78d1570497abf785fba33fdab2108aef551d0390003afcb2b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "CommonInfectedController",
+      "referent": 26531,
+      "data_model_path": "ServerScriptService/BLACKWOOD_AI/CommonInfectedController",
+      "file": "exported-place/ServerScriptService__26511/ModuleScript/CommonInfectedController__26531.module.luau",
+      "source_bytes": 15119,
+      "source_sha256": "0c3e30fac5fd7365da924289241f3b457e780c471eced065568b1f80c362d154"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "StimulusService",
+      "referent": 26530,
+      "data_model_path": "ServerScriptService/BLACKWOOD_AI/StimulusService",
+      "file": "exported-place/ServerScriptService__26511/ModuleScript/StimulusService__26530.module.luau",
+      "source_bytes": 2312,
+      "source_sha256": "3b3ae87cda8d143d2e5c1df063c12218c44bbc55d6116a9088411e727d46e765"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "TorcedorController",
+      "referent": 26529,
+      "data_model_path": "ServerScriptService/BLACKWOOD_AI/TorcedorController",
+      "file": "exported-place/ServerScriptService__26511/ModuleScript/TorcedorController__26529.module.luau",
+      "source_bytes": 16910,
+      "source_sha256": "d56221a0c1934c9035364119469cd8c73a37c90962c3b6205d0c7a6044d27b00"
+    },
+    {
+      "class": "Script",
+      "name": "BLACKWOOD_BossSealController",
+      "referent": 26535,
+      "data_model_path": "ServerScriptService/BLACKWOOD_BossSealController",
+      "file": "exported-place/ServerScriptService__26511/Script/BLACKWOOD_BossSealController__26535.server.luau",
+      "source_bytes": 4294,
+      "source_sha256": "c00d02b019d5e733624e0f69b26036cb18d552654a6c65a859a5fbc91ef5a331"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "CombatService",
+      "referent": 26533,
+      "data_model_path": "ServerScriptService/BLACKWOOD_Hobgoblin/CombatService",
+      "file": "exported-place/ServerScriptService__26511/ModuleScript/CombatService__26533.module.luau",
+      "source_bytes": 22069,
+      "source_sha256": "ca2a9e5e711e5f8502df64821e6fab05dbdf5f2c4d533bf4f01f824434b27da6"
+    },
+    {
+      "class": "Script",
+      "name": "MerchantServer",
+      "referent": 26534,
+      "data_model_path": "ServerScriptService/BLACKWOOD_Hobgoblin/MerchantServer",
+      "file": "exported-place/ServerScriptService__26511/Script/MerchantServer__26534.server.luau",
+      "source_bytes": 50203,
+      "source_sha256": "726a1ed76946a35de7a52abf0310188ab950ab490e65b783feebe6a80612956d"
+    },
+    {
+      "class": "Script",
+      "name": "CreatureShooterServer",
+      "referent": 26512,
+      "data_model_path": "ServerScriptService/CreatureShooterServer",
+      "file": "exported-place/ServerScriptService__26511/Script/CreatureShooterServer__26512.server.luau",
+      "source_bytes": 18507,
+      "source_sha256": "bdb599fdc645c3b297eb9ccda821b51aacc4d82996cb87c3d7bd5c36e09d9d0d"
+    },
+    {
+      "class": "Script",
+      "name": "MainServerNVG",
+      "referent": 26517,
+      "data_model_path": "ServerScriptService/MainServerNVG",
+      "file": "exported-place/ServerScriptService__26511/Script/MainServerNVG__26517.server.luau",
+      "source_bytes": 1823,
+      "source_sha256": "28fa0c0db7b38da396197b0572a763d9a74ea619b42ec1b8dc260ab3a9e96002"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainNVG",
+      "referent": 26518,
+      "data_model_path": "ServerScriptService/MainServerNVG/MainNVG",
+      "file": "exported-place/ServerScriptService__26511/LocalScript/MainNVG__26518.client.luau",
+      "source_bytes": 6407,
+      "source_sha256": "8206741f3aff31927d5d75c8ec7ecbde1e8772d1b0bcfcf18a1ca5993f484103"
+    },
+    {
+      "class": "Script",
+      "name": "PlayerDataServer",
+      "referent": 26515,
+      "data_model_path": "ServerScriptService/PlayerDataServer",
+      "file": "exported-place/ServerScriptService__26511/Script/PlayerDataServer__26515.server.luau",
+      "source_bytes": 4993,
+      "source_sha256": "b074977b03336bee1cd53ddf5ffd29f16f638c379ee8af6dc3511a5ab5b74968"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieSectorServer",
+      "referent": 26514,
+      "data_model_path": "ServerScriptService/ZombieSectorServer",
+      "file": "exported-place/ServerScriptService__26511/Script/ZombieSectorServer__26514.server.luau",
+      "source_bytes": 3135,
+      "source_sha256": "a39d64795998e05ac37006a47c014a8b0492d001d88f67a0e6536c641c6767f8"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer",
+      "referent": 26513,
+      "data_model_path": "ServerScriptService/ZombieWaveServer",
+      "file": "exported-place/ServerScriptService__26511/Script/ZombieWaveServer__26513.server.luau",
+      "source_bytes": 53188,
+      "source_sha256": "02f7f48861ce713d2aab968f272bd330edf73eab71f2afeccb9062d5f70882a3"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Config_BeforeBLACKWOOD",
+      "referent": 29917,
+      "data_model_path": "ServerStorage/ACS_IntegrationBackup_20261017/ACS_Config_BeforeBLACKWOOD",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Config_BeforeBLACKWOOD__29917.module.luau",
+      "source_bytes": 4058,
+      "source_sha256": "d210a2865adcfa5d2cab2fa95bd536f8f56c419d0ad719fdb143c9ee14e5bb66"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ACS_Framework_BeforeBLACKWOOD",
+      "referent": 29916,
+      "data_model_path": "ServerStorage/ACS_IntegrationBackup_20261017/ACS_Framework_BeforeBLACKWOOD",
+      "file": "exported-place/ServerStorage__26536/LocalScript/ACS_Framework_BeforeBLACKWOOD__29916.client.luau",
+      "source_bytes": 82032,
+      "source_sha256": "41542b76fec6a9ca7c61c11282e2397087758f3a2d8cbef982d2b0a61b6d181c"
+    },
+    {
+      "class": "Script",
+      "name": "ACS_Server_BeforeBLACKWOOD",
+      "referent": 29912,
+      "data_model_path": "ServerStorage/ACS_IntegrationBackup_20261017/ACS_Server_BeforeBLACKWOOD",
+      "file": "exported-place/ServerStorage__26536/Script/ACS_Server_BeforeBLACKWOOD__29912.server.luau",
+      "source_bytes": 37179,
+      "source_sha256": "0e39ebfe3467560633a5b4d8d818beeaf608fb1f8487b04ac23168a826bb800d"
+    },
+    {
+      "class": "Script",
+      "name": "CreatureShooterServer_BeforeACS",
+      "referent": 29911,
+      "data_model_path": "ServerStorage/ACS_IntegrationBackup_20261017/CreatureShooterServer_BeforeACS",
+      "file": "exported-place/ServerStorage__26536/Script/CreatureShooterServer_BeforeACS__29911.server.luau",
+      "source_bytes": 13070,
+      "source_sha256": "7095cba384d450b79ee0f9f053651c56a064474fa4ff69d8dbf19d4b0d692eb3"
+    },
+    {
+      "class": "LocalScript",
+      "name": "FPSFeedback_BeforeACS",
+      "referent": 29915,
+      "data_model_path": "ServerStorage/ACS_IntegrationBackup_20261017/FPSFeedback_BeforeACS",
+      "file": "exported-place/ServerStorage__26536/LocalScript/FPSFeedback_BeforeACS__29915.client.luau",
+      "source_bytes": 5932,
+      "source_sha256": "5a364a46cfdca3de678ce37dd8dd6f11f5754370c85ec2b78ae84611872f36c7"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_BeforeACS",
+      "referent": 29914,
+      "data_model_path": "ServerStorage/ACS_IntegrationBackup_20261017/MainMenu_BeforeACS",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_BeforeACS__29914.client.luau",
+      "source_bytes": 26449,
+      "source_sha256": "623daea4e4d7346bec3674647fd299097b0a90c2016f90b9d051e5f46e8934d5"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforeACS",
+      "referent": 29913,
+      "data_model_path": "ServerStorage/ACS_IntegrationBackup_20261017/ZombieWaveServer_BeforeACS",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforeACS__29913.server.luau",
+      "source_bytes": 37682,
+      "source_sha256": "a27fafa5605a5db5bbc9015678709abc257c2950a9f4feef437f1f3823ce74ec"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 26710,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/ACS M82A1/M82A1/Tool/M82A1/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__26710.module.luau",
+      "source_bytes": 13695,
+      "source_sha256": "ff02435aa3a8e5f0993fa9c9879df45aa66ca46dfdc8b7c4decd37e059fe4591"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 26711,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/ACS M82A1/M82A1/Tool/M82A1/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__26711.module.luau",
+      "source_bytes": 2214,
+      "source_sha256": "0f1912c55a05428662e314581182c56f68a54a43483ac41812a81581ce13b2ad"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Setup",
+      "referent": 27486,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/AP/T1 REECE14/Client/Tool/AP/T1 RECCE14/ACS_Modulo/ACS_Setup",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Setup__27486.module.luau",
+      "source_bytes": 46,
+      "source_sha256": "87c433f764f2e20cc48c88627d931f2330ae2b87c1831b19e2139d6379ab851e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Animations",
+      "referent": 27484,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/AP/T1 REECE14/Client/Tool/AP/T1 RECCE14/ACS_Modulo/Variaveis/Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Animations__27484.module.luau",
+      "source_bytes": 12043,
+      "source_sha256": "bf54dcb9c3f639a49348ecb7df1602fab7c485a960d0151d0adc3ac528d6536b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Settings",
+      "referent": 27480,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/AP/T1 REECE14/Client/Tool/AP/T1 RECCE14/ACS_Modulo/Variaveis/Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Settings__27480.module.luau",
+      "source_bytes": 6334,
+      "source_sha256": "f87419eafe3d56ee21d904f1a002fbe9a279902df8adaa3192e87f39ec5eb0d2"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Setup",
+      "referent": 27655,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/AP/T1 SR16/Tool/AP/T1 SR16/ACS_Modulo/ACS_Setup",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Setup__27655.module.luau",
+      "source_bytes": 46,
+      "source_sha256": "87c433f764f2e20cc48c88627d931f2330ae2b87c1831b19e2139d6379ab851e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Animations",
+      "referent": 27653,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/AP/T1 SR16/Tool/AP/T1 SR16/ACS_Modulo/Variaveis/Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Animations__27653.module.luau",
+      "source_bytes": 12043,
+      "source_sha256": "bf54dcb9c3f639a49348ecb7df1602fab7c485a960d0151d0adc3ac528d6536b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Settings",
+      "referent": 27649,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/AP/T1 SR16/Tool/AP/T1 SR16/ACS_Modulo/Variaveis/Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Settings__27649.module.luau",
+      "source_bytes": 6329,
+      "source_sha256": "1427d17579c0f88ea16db029a42cca5532c426c818f88d2124d2f1e84824b6db"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Setup",
+      "referent": 27152,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Client/Tool/AP/M3 AR556/ACS_Modulo/ACS_Setup",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Setup__27152.module.luau",
+      "source_bytes": 46,
+      "source_sha256": "87c433f764f2e20cc48c88627d931f2330ae2b87c1831b19e2139d6379ab851e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Animations",
+      "referent": 27150,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Client/Tool/AP/M3 AR556/ACS_Modulo/Variaveis/Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Animations__27150.module.luau",
+      "source_bytes": 12043,
+      "source_sha256": "bf54dcb9c3f639a49348ecb7df1602fab7c485a960d0151d0adc3ac528d6536b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Settings",
+      "referent": 27146,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Client/Tool/AP/M3 AR556/ACS_Modulo/Variaveis/Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Settings__27146.module.luau",
+      "source_bytes": 6332,
+      "source_sha256": "7607c056229e54b7c00132e5537b5c9fed10b32d6e93715b92faef2cfa95bc5c"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Setup",
+      "referent": 27327,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Client/Tool/AP/M4 SR16/ACS_Modulo/ACS_Setup",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Setup__27327.module.luau",
+      "source_bytes": 46,
+      "source_sha256": "87c433f764f2e20cc48c88627d931f2330ae2b87c1831b19e2139d6379ab851e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Animations",
+      "referent": 27325,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Client/Tool/AP/M4 SR16/ACS_Modulo/Variaveis/Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Animations__27325.module.luau",
+      "source_bytes": 12043,
+      "source_sha256": "bf54dcb9c3f639a49348ecb7df1602fab7c485a960d0151d0adc3ac528d6536b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Settings",
+      "referent": 27321,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Client/Tool/AP/M4 SR16/ACS_Modulo/Variaveis/Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Settings__27321.module.luau",
+      "source_bytes": 6325,
+      "source_sha256": "2c8927a016915d6654990d6cc2046058c4324da6031b313a94cb99b5c723625f"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Setup",
+      "referent": 27017,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Client/Tool/TRJ/ACP SR16/ACS_Modulo/ACS_Setup",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Setup__27017.module.luau",
+      "source_bytes": 46,
+      "source_sha256": "87c433f764f2e20cc48c88627d931f2330ae2b87c1831b19e2139d6379ab851e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Animations",
+      "referent": 27015,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Client/Tool/TRJ/ACP SR16/ACS_Modulo/Variaveis/Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Animations__27015.module.luau",
+      "source_bytes": 12043,
+      "source_sha256": "bf54dcb9c3f639a49348ecb7df1602fab7c485a960d0151d0adc3ac528d6536b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Settings",
+      "referent": 27011,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Client/Tool/TRJ/ACP SR16/ACS_Modulo/Variaveis/Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Settings__27011.module.luau",
+      "source_bytes": 6331,
+      "source_sha256": "45eb5e90f72729542354cfedb701b7eab5bc2d70faa2c81dfea74478c19cc14d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Setup",
+      "referent": 27819,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/ET/553 M&P15/Client/Tool/ET/553 M&P15/ACS_Modulo/ACS_Setup",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Setup__27819.module.luau",
+      "source_bytes": 46,
+      "source_sha256": "87c433f764f2e20cc48c88627d931f2330ae2b87c1831b19e2139d6379ab851e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Animations",
+      "referent": 27817,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/ET/553 M&P15/Client/Tool/ET/553 M&P15/ACS_Modulo/Variaveis/Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Animations__27817.module.luau",
+      "source_bytes": 12043,
+      "source_sha256": "bf54dcb9c3f639a49348ecb7df1602fab7c485a960d0151d0adc3ac528d6536b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Settings",
+      "referent": 27813,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/ET/553 M&P15/Client/Tool/ET/553 M&P15/ACS_Modulo/Variaveis/Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Settings__27813.module.luau",
+      "source_bytes": 6333,
+      "source_sha256": "5d1e7f48ec896b0109582857f5b18f6323a135c0f7bc53d2a4da7269c9029642"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Setup",
+      "referent": 27984,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/ET/EXPS2 SR16/Tool/ET/EXPS2 SR16/ACS_Modulo/ACS_Setup",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Setup__27984.module.luau",
+      "source_bytes": 46,
+      "source_sha256": "87c433f764f2e20cc48c88627d931f2330ae2b87c1831b19e2139d6379ab851e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Animations",
+      "referent": 27982,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/ET/EXPS2 SR16/Tool/ET/EXPS2 SR16/ACS_Modulo/Variaveis/Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Animations__27982.module.luau",
+      "source_bytes": 12043,
+      "source_sha256": "bf54dcb9c3f639a49348ecb7df1602fab7c485a960d0151d0adc3ac528d6536b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Settings",
+      "referent": 27978,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/ET/EXPS2 SR16/Tool/ET/EXPS2 SR16/ACS_Modulo/Variaveis/Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Settings__27978.module.luau",
+      "source_bytes": 6332,
+      "source_sha256": "af9d74ba492f379f4b6ae3bebe6975030a027c8e462028689c94f54e8296b7cd"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 26640,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/M107/M107/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__26640.module.luau",
+      "source_bytes": 11244,
+      "source_sha256": "9e8ed9adab053e95d5e46c1a462de75b22a0d14444db59d0ca5997fe981634b2"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 26641,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/M107/M107/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__26641.module.luau",
+      "source_bytes": 2208,
+      "source_sha256": "92f181cd6ec8219e2bdfde5cfed450ac3575a1a8e8b5a09ee718900e9bc24615"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 28479,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/M4A1 URG-I/M4A1 URG-I/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__28479.module.luau",
+      "source_bytes": 13669,
+      "source_sha256": "09c5e92303ff9ed099b9afae74d23b25319f0d47478e1ed8aed40ead179c6378"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 28478,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/M4A1 URG-I/M4A1 URG-I/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__28478.module.luau",
+      "source_bytes": 2195,
+      "source_sha256": "5118ca46c591d09717048b696c3db81cc45346ec56f01e8f18b1041aafca109a"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Setup",
+      "referent": 28039,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/OEMTLR1G17G3/Tool/OEMTLR1G17G3/ACS_Modulo/ACS_Setup",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Setup__28039.module.luau",
+      "source_bytes": 46,
+      "source_sha256": "87c433f764f2e20cc48c88627d931f2330ae2b87c1831b19e2139d6379ab851e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Animations",
+      "referent": 28038,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/OEMTLR1G17G3/Tool/OEMTLR1G17G3/ACS_Modulo/Variaveis/Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Animations__28038.module.luau",
+      "source_bytes": 11818,
+      "source_sha256": "1c8a945872cadd82097a8c4585807a24700cbdc00b528675536921b17de1a565"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Settings",
+      "referent": 28037,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/OEMTLR1G17G3/Tool/OEMTLR1G17G3/ACS_Modulo/Variaveis/Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Settings__28037.module.luau",
+      "source_bytes": 6337,
+      "source_sha256": "854779338340d6c67470e39ec2f1051b5baa8f4645f59ac5dc252e25e7038925"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 28372,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Reaper/Reaper/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__28372.module.luau",
+      "source_bytes": 13669,
+      "source_sha256": "09c5e92303ff9ed099b9afae74d23b25319f0d47478e1ed8aed40ead179c6378"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 28371,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Reaper/Reaper/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__28371.module.luau",
+      "source_bytes": 2194,
+      "source_sha256": "2193d0e0450c9cef8b76b5d15cb5fc277e1a1ad40eab135e2e780ec45fea8145"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "properties",
+      "referent": 28390,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/Reaper/properties",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/properties__28390.module.luau",
+      "source_bytes": 276,
+      "source_sha256": "ad42997a4bc4573a7163deb3a229b448260f4d2d915d640fb6be0a8f1c4ec048"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Suppressor",
+      "referent": 28605,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/SCAR-H/Suppressor",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Suppressor__28605.module.luau",
+      "source_bytes": 1076,
+      "source_sha256": "9d716a3153cf459517b4860a4966a150e05d44754f9dd12f69326924ced1acff"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Setup",
+      "referent": 28092,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/TLR1G17G3/Tool/TLR1G17G3/ACS_Modulo/ACS_Setup",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Setup__28092.module.luau",
+      "source_bytes": 46,
+      "source_sha256": "87c433f764f2e20cc48c88627d931f2330ae2b87c1831b19e2139d6379ab851e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Animations",
+      "referent": 28091,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/TLR1G17G3/Tool/TLR1G17G3/ACS_Modulo/Variaveis/Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Animations__28091.module.luau",
+      "source_bytes": 11818,
+      "source_sha256": "1c8a945872cadd82097a8c4585807a24700cbdc00b528675536921b17de1a565"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Settings",
+      "referent": 28090,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/TLR1G17G3/Tool/TLR1G17G3/ACS_Modulo/Variaveis/Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Settings__28090.module.luau",
+      "source_bytes": 6333,
+      "source_sha256": "7e034087a1e72fbea5558fd0893dfdfe9b00e113a50f97f93ad6e1e19f3176f5"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 28253,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/VERY GOOD AK/AK-47/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__28253.module.luau",
+      "source_bytes": 11160,
+      "source_sha256": "6a1ee4b22843f0ab3a023e10bbac47f54115002c5e62d89b035cb82342298e43"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 28252,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/VERY GOOD AK/AK-47/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__28252.module.luau",
+      "source_bytes": 2198,
+      "source_sha256": "8f776c9981a3ac497d34c3298c4daaa7bc19c1d831e11d52b995190a99a3dd8b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 28300,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/[ACS 2.0.1]  MP5 COD MW  2019/MP5/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__28300.module.luau",
+      "source_bytes": 10921,
+      "source_sha256": "716895c95789ac2e1b2d95292225236ef215a620887d294e8928713cc16cd7d4"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 28299,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/[ACS 2.0.1]  MP5 COD MW  2019/MP5/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__28299.module.luau",
+      "source_bytes": 2175,
+      "source_sha256": "a900c6775f4bd60773f12622bc34e2670eda20b051e11474d8d7bf7b02ba12de"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 28530,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/[ACS 2.0.1] M249/M249/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__28530.module.luau",
+      "source_bytes": 18234,
+      "source_sha256": "505258066beded0a2a797b968f764cb492fe14acb690db4d48a9df6ebe405839"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 28531,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/[ACS 2.0.1] M249/M249/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__28531.module.luau",
+      "source_bytes": 2206,
+      "source_sha256": "fda6096bea5ffb2516614f1c7d5fca49dc4f0b4e65237401536685d0a2bb4e5a"
+    },
+    {
+      "class": "Script",
+      "name": "READ ME",
+      "referent": 28532,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Gun Pack/[ACS 2.0.1] M249/READ ME",
+      "file": "exported-place/ServerStorage__26536/Script/READ ME__28532.server.luau",
+      "source_bytes": 223,
+      "source_sha256": "84382de0ed63ceffa651e75694d4b6293e4c979238a6035d93a163de60bcf065"
+    },
+    {
+      "class": "LocalScript",
+      "name": "RbxCharacterSounds",
+      "referent": 29679,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/ACS FootStep Sys/Ungroup in StarterPlayerScripts/RbxCharacterSounds",
+      "file": "exported-place/ServerStorage__26536/LocalScript/RbxCharacterSounds__29679.client.luau",
+      "source_bytes": 10255,
+      "source_sha256": "226de0365b8297f4783ea081950ebab7874d42cb8b7c3e9d3e44eb25d939fd5f"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "READ ME",
+      "referent": 29680,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/READ ME",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/READ ME__29680.module.luau",
+      "source_bytes": 2733,
+      "source_sha256": "8dcc0cdff24e476cc1041dca77736f4d7a75320a680da3c0952f639e2262a6c9"
+    },
+    {
+      "class": "Script",
+      "name": "MainServerNVG",
+      "referent": 29628,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Spite90's NVG Edit/Ungroup in ServerScriptService/MainServerNVG",
+      "file": "exported-place/ServerStorage__26536/Script/MainServerNVG__29628.server.luau",
+      "source_bytes": 1823,
+      "source_sha256": "28fa0c0db7b38da396197b0572a763d9a74ea619b42ec1b8dc260ab3a9e96002"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainNVG",
+      "referent": 29629,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Spite90's NVG Edit/Ungroup in ServerScriptService/MainServerNVG/MainNVG",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainNVG__29629.client.luau",
+      "source_bytes": 6407,
+      "source_sha256": "8206741f3aff31927d5d75c8ec7ecbde1e8772d1b0bcfcf18a1ca5993f484103"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29555,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/Flashbang/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29555.module.luau",
+      "source_bytes": 4099,
+      "source_sha256": "b6943dedc3ef0258440037e77016e5d49bdc90a7b596370ec4c06a1d1271aae0"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29554,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/Flashbang/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29554.module.luau",
+      "source_bytes": 2145,
+      "source_sha256": "a7dae67d58c2f54d3e857e03a7fb3f1f7677de171c373ed48009cbd4113d82ff"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29558,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/HK33/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29558.module.luau",
+      "source_bytes": 10916,
+      "source_sha256": "ffb3cbadfcc6e218d9ebe68a041cd876314b3fa21fc43367e045c0b1f958c545"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29557,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/HK33/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29557.module.luau",
+      "source_bytes": 2201,
+      "source_sha256": "1f6826e6cc577c63483ab0e6b6092e4b2de5e44a3bd8d935d4c6ee7b9abf2cfb"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29561,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/HK416/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29561.module.luau",
+      "source_bytes": 11160,
+      "source_sha256": "6a1ee4b22843f0ab3a023e10bbac47f54115002c5e62d89b035cb82342298e43"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29560,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/HK416/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29560.module.luau",
+      "source_bytes": 2199,
+      "source_sha256": "05479fe5d49e77ac88bb7ad7b63b9af2afe19e1435a3c61879af8f0fe7ffc7b3"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29564,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/Knife/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29564.module.luau",
+      "source_bytes": 4634,
+      "source_sha256": "0a317b0439d2232a8b39e29894a845567f1e693783db1b7f22f408dabb8fae57"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29563,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/Knife/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29563.module.luau",
+      "source_bytes": 2138,
+      "source_sha256": "420002658e539063e66f4de4a7b8f89e11fb63062fa79abcd7664c92280489fe"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29567,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/M18/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29567.module.luau",
+      "source_bytes": 4099,
+      "source_sha256": "b6943dedc3ef0258440037e77016e5d49bdc90a7b596370ec4c06a1d1271aae0"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29566,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/M18/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29566.module.luau",
+      "source_bytes": 2145,
+      "source_sha256": "a7dae67d58c2f54d3e857e03a7fb3f1f7677de171c373ed48009cbd4113d82ff"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29570,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/M67/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29570.module.luau",
+      "source_bytes": 4099,
+      "source_sha256": "b6943dedc3ef0258440037e77016e5d49bdc90a7b596370ec4c06a1d1271aae0"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29569,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/M67/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29569.module.luau",
+      "source_bytes": 2145,
+      "source_sha256": "a7dae67d58c2f54d3e857e03a7fb3f1f7677de171c373ed48009cbd4113d82ff"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29573,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/M870/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29573.module.luau",
+      "source_bytes": 9476,
+      "source_sha256": "8f18f1e37d7b23fe77ab2175c806402194055d26afbfd208eb9972fd69be6f1a"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29572,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/M870/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29572.module.luau",
+      "source_bytes": 2203,
+      "source_sha256": "6470db952d2c99b27196a0894ca7821f56ee468023beb30d9395f5f8216bbd1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29576,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/MP5/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29576.module.luau",
+      "source_bytes": 10921,
+      "source_sha256": "716895c95789ac2e1b2d95292225236ef215a620887d294e8928713cc16cd7d4"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29575,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/MP5/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29575.module.luau",
+      "source_bytes": 2175,
+      "source_sha256": "a900c6775f4bd60773f12622bc34e2670eda20b051e11474d8d7bf7b02ba12de"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29579,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/R700/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29579.module.luau",
+      "source_bytes": 10856,
+      "source_sha256": "8bc0d39a307aeef500d112a0e90b42a588e2e4f869f5fc81df463625793b2346"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29578,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/R700/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29578.module.luau",
+      "source_bytes": 2213,
+      "source_sha256": "e51bd00016c2aa950639497ad886744257c4cd0abc6df8f4422aadb07f713991"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29582,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/USP/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29582.module.luau",
+      "source_bytes": 9187,
+      "source_sha256": "49899425b6e5e52598ed7ac16056c06916799ddc62b3ebe3faf8a690984ad0eb"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29581,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/TOOLS/USP/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29581.module.luau",
+      "source_bytes": 2175,
+      "source_sha256": "1871944861aabe1864321f60db80081e95f4ca7b1d3ab1936c607887d29c7da2"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "AN PEQ",
+      "referent": 29504,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/AN PEQ",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/AN PEQ__29504.module.luau",
+      "source_bytes": 1057,
+      "source_sha256": "8e27369fefd12e46cf8627e74a8929e71b28284e744e3f0b233cf6d36a2caebd"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Acog",
+      "referent": 29493,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Acog",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Acog__29493.module.luau",
+      "source_bytes": 1061,
+      "source_sha256": "1c0d7e1b04632543474018deded44f52c4cb7ebe8a7fbaf362baaf7a94ad383e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Aimpoint",
+      "referent": 29507,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Aimpoint",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Aimpoint__29507.module.luau",
+      "source_bytes": 1059,
+      "source_sha256": "81dd9f7a4c38833bbb7420a3bc16c5ec4df75896daf6d79ad55d4cdc89d05c1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Angled Grip",
+      "referent": 29499,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Angled Grip",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Angled Grip__29499.module.luau",
+      "source_bytes": 1073,
+      "source_sha256": "d0b440dc61acdbb9340c1585a2dfc2266c43d947ce43cd00636aae274af676b4"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Base",
+      "referent": 29500,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Base",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Base__29500.module.luau",
+      "source_bytes": 1059,
+      "source_sha256": "81dd9f7a4c38833bbb7420a3bc16c5ec4df75896daf6d79ad55d4cdc89d05c1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Bipod",
+      "referent": 29505,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Bipod",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Bipod__29505.module.luau",
+      "source_bytes": 1058,
+      "source_sha256": "b397614186466b2c4a6049dec9b7eb7365e23cb7362caf37748bbb45873613f2"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Compensator",
+      "referent": 29496,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Compensator",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Compensator__29496.module.luau",
+      "source_bytes": 1067,
+      "source_sha256": "b684de509e025ca3f49fc850465c8efafe6c9b6b777506b50b228d57896c82d0"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "EOTech",
+      "referent": 29491,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/EOTech",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/EOTech__29491.module.luau",
+      "source_bytes": 1059,
+      "source_sha256": "81dd9f7a4c38833bbb7420a3bc16c5ec4df75896daf6d79ad55d4cdc89d05c1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Flash Hider",
+      "referent": 29495,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Flash Hider",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Flash Hider__29495.module.luau",
+      "source_bytes": 1058,
+      "source_sha256": "b5e4824b9e1132c3262ffb64547826932c35dead86306efe17077949579b20f9"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Flashlight",
+      "referent": 29503,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Flashlight",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Flashlight__29503.module.luau",
+      "source_bytes": 1058,
+      "source_sha256": "dc32c635717380f25dcce0582c640aa178fadb88eabf7612cdf70aea85ed7f46"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Laser",
+      "referent": 29501,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Laser",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Laser__29501.module.luau",
+      "source_bytes": 1066,
+      "source_sha256": "0d8ef5d98d2d2f03c22c4c4081d7bcb6ac13079fd989b2e9c1a0f40456b3f0c9"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Muzzle Brake",
+      "referent": 29497,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Muzzle Brake",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Muzzle Brake__29497.module.luau",
+      "source_bytes": 1071,
+      "source_sha256": "e004d3b6c15721c0f71c80b1f92758ca049471dd71afbfc2e1aac10a145bc9c3"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "PM II",
+      "referent": 29506,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/PM II",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/PM II__29506.module.luau",
+      "source_bytes": 1061,
+      "source_sha256": "c1fd5afbebb46986f567e3a3772c3edbc90eaca83244c9853edc5207c50cbf67"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Reflex",
+      "referent": 29492,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Reflex",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Reflex__29492.module.luau",
+      "source_bytes": 1059,
+      "source_sha256": "81dd9f7a4c38833bbb7420a3bc16c5ec4df75896daf6d79ad55d4cdc89d05c1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Suppressor",
+      "referent": 29494,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Suppressor",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Suppressor__29494.module.luau",
+      "source_bytes": 1076,
+      "source_sha256": "9d716a3153cf459517b4860a4966a150e05d44754f9dd12f69326924ced1acff"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "TA33 Acog",
+      "referent": 29502,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/TA33 Acog",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/TA33 Acog__29502.module.luau",
+      "source_bytes": 1061,
+      "source_sha256": "03d144a2adb6c46e8965f01ce0c54cba0e9e6a0e9f58130dd6fbfb071ec035e0"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Vertical Grip",
+      "referent": 29498,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/AttModules/Vertical Grip",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Vertical Grip__29498.module.luau",
+      "source_bytes": 1073,
+      "source_sha256": "746c9cb049da6f5af74bd95ad0ca660fb64df5ad75802f345dfe58d34f3325ea"
+    },
+    {
+      "class": "LocalScript",
+      "name": "TeamTag",
+      "referent": 28666,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/Essential/TeamTag",
+      "file": "exported-place/ServerStorage__26536/LocalScript/TeamTag__28666.client.luau",
+      "source_bytes": 943,
+      "source_sha256": "3651114b997d35bd6feeb32b40292986f0457ceb3d95b8614e3f9ebcc77a1d6e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "CombatLog",
+      "referent": 29377,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/GameRules/CombatLog",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/CombatLog__29377.module.luau",
+      "source_bytes": 41,
+      "source_sha256": "d141ef151b28a33f76f949eae504ecbaf2d783506e65a0b8cfc74ea9a6fcb399"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Config",
+      "referent": 29376,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/GameRules/Config",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Config__29376.module.luau",
+      "source_bytes": 4058,
+      "source_sha256": "d210a2865adcfa5d2cab2fa95bd536f8f56c419d0ad719fdb143c9ee14e5bb66"
+    },
+    {
+      "class": "Script",
+      "name": "Damage",
+      "referent": 29523,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/GrenadeModels/Flashbang/Grenade/Damage",
+      "file": "exported-place/ServerStorage__26536/Script/Damage__29523.server.luau",
+      "source_bytes": 4036,
+      "source_sha256": "7cbb44473df22a90f2c136f784dfc8acafb40afda1abcf314dc74eb5d08298dc"
+    },
+    {
+      "class": "LocalScript",
+      "name": "Bang",
+      "referent": 29527,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/GrenadeModels/Flashbang/Grenade/Damage/Bangson/Bang",
+      "file": "exported-place/ServerStorage__26536/LocalScript/Bang__29527.client.luau",
+      "source_bytes": 901,
+      "source_sha256": "b80b9a033b2a3b64717cf83c1b8c85a11e7c85d0435828a2697052c650be0fff"
+    },
+    {
+      "class": "LocalScript",
+      "name": "Stun",
+      "referent": 29528,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/GrenadeModels/Flashbang/Grenade/Damage/Bangson/Stun",
+      "file": "exported-place/ServerStorage__26536/LocalScript/Stun__29528.client.luau",
+      "source_bytes": 901,
+      "source_sha256": "84a53508d30caa4557cc3a11c2f2563a5c81c37dc45a72a04cdac1063bd21551"
+    },
+    {
+      "class": "Script",
+      "name": "Damage",
+      "referent": 29540,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/GrenadeModels/M18/Grenade/Damage",
+      "file": "exported-place/ServerStorage__26536/Script/Damage__29540.server.luau",
+      "source_bytes": 341,
+      "source_sha256": "4784cc1d86168af096ce8bc30dc801c10560bd13b04c6953f73a6819c8a742d0"
+    },
+    {
+      "class": "Script",
+      "name": "Damage",
+      "referent": 29549,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/GrenadeModels/M67/Grenade/Damage",
+      "file": "exported-place/ServerStorage__26536/Script/Damage__29549.server.luau",
+      "source_bytes": 2378,
+      "source_sha256": "092e5ec13c674abf7cd36c806b7f4d7c0f6513f4a59f109df5176ae0abca3b81"
+    },
+    {
+      "class": "LocalScript",
+      "name": "CLS",
+      "referent": 29370,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/HUD/CombatLog/CLS",
+      "file": "exported-place/ServerStorage__26536/LocalScript/CLS__29370.client.luau",
+      "source_bytes": 495,
+      "source_sha256": "6016a5862daa098148894f8404d6916db9bacae93841e66f39357badd844bd53"
+    },
+    {
+      "class": "LocalScript",
+      "name": "GPS",
+      "referent": 28961,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/HUD/GPShud/GPS",
+      "file": "exported-place/ServerStorage__26536/LocalScript/GPS__28961.client.luau",
+      "source_bytes": 5147,
+      "source_sha256": "5d42e6f94abd6e55580ee75540da0613072c6e3dfc2dfc4f5bc451e89c76bb1a"
+    },
+    {
+      "class": "LocalScript",
+      "name": "FomeSede",
+      "referent": 29100,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/HUD/StatusUI/FomeSede",
+      "file": "exported-place/ServerStorage__26536/LocalScript/FomeSede__29100.client.luau",
+      "source_bytes": 3078,
+      "source_sha256": "6bbd68371cc58bd76801df32064afb892e562b3ebc1319b126f81c0df4d9b5b1"
+    },
+    {
+      "class": "LocalScript",
+      "name": "LocalScript",
+      "referent": 29138,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/HUD/StatusUI/InteractionMenu/LocalScript",
+      "file": "exported-place/ServerStorage__26536/LocalScript/LocalScript__29138.client.luau",
+      "source_bytes": 348,
+      "source_sha256": "2ba6e1193455cf30bc9dcce866d38064178a2206eabe9cc1ca7ae816e1df495b"
+    },
+    {
+      "class": "LocalScript",
+      "name": "Main",
+      "referent": 29111,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/HUD/StatusUI/Main",
+      "file": "exported-place/ServerStorage__26536/LocalScript/Main__29111.client.luau",
+      "source_bytes": 20572,
+      "source_sha256": "97717aa4a9c83dae6e6665d60bc3d831c5a20ca720167499558e1d46cea51061"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MedicateHandler",
+      "referent": 29358,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/HUD/StatusUI/Medic_Sys/MedicateHandler",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MedicateHandler__29358.client.luau",
+      "source_bytes": 17179,
+      "source_sha256": "bf43d78c1e3ab0b93c4186d1857acb8c563e780d52d85641b7d0975b36f99cc2"
+    },
+    {
+      "class": "LocalScript",
+      "name": "Old",
+      "referent": 29099,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/HUD/StatusUI/Old/Old",
+      "file": "exported-place/ServerStorage__26536/LocalScript/Old__29099.client.luau",
+      "source_bytes": 15630,
+      "source_sha256": "c35e9d123168798a57ba179ad91cacc9bd0add805c2067db4b879959c6be5874"
+    },
+    {
+      "class": "LocalScript",
+      "name": "Stances",
+      "referent": 28991,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/HUD/StatusUI/Stances",
+      "file": "exported-place/ServerStorage__26536/LocalScript/Stances__28991.client.luau",
+      "source_bytes": 7469,
+      "source_sha256": "f02fb9bc3150ac07019adf25641dd2e2cc5e5689c02146352c56a8d09c7ced0c"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Hitmarker",
+      "referent": 29512,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/Modules/Hitmarker",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Hitmarker__29512.module.luau",
+      "source_bytes": 32763,
+      "source_sha256": "edc097b22b4fee5e397128e3b840886d9b3f209f91a82ed1bff571bd22b04976"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Ragdoll",
+      "referent": 29511,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/Modules/Ragdoll",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Ragdoll__29511.module.luau",
+      "source_bytes": 10419,
+      "source_sha256": "c15d09f943e49f2e29884af8bd101b5ee428562b36cc89b197e6352c69278256"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Spring",
+      "referent": 29510,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/Modules/Spring",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Spring__29510.module.luau",
+      "source_bytes": 3055,
+      "source_sha256": "a140b3f87405c908ce8404123bf8531e5ee2096d4943c0ba9817a4f447b1f0e7"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Thread",
+      "referent": 29513,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/Modules/Thread",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Thread__29513.module.luau",
+      "source_bytes": 585,
+      "source_sha256": "a6922e8f6bdc94f895b26d82f01ac084dd0acd65d5dceface421d8eec4fd854d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Utilities",
+      "referent": 29509,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ReplicatedStorage/ACS_Engine/Modules/Utilities",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/Utilities__29509.module.luau",
+      "source_bytes": 1024,
+      "source_sha256": "d28b7b5b4fe501e6b92810c5e09ebf3046f1e9844ee09329087c5bcca7067267"
+    },
+    {
+      "class": "Script",
+      "name": "ACS_Server",
+      "referent": 29551,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in ServerScriptService/ACS_Server",
+      "file": "exported-place/ServerStorage__26536/Script/ACS_Server__29551.server.luau",
+      "source_bytes": 37179,
+      "source_sha256": "0e39ebfe3467560633a5b4d8d818beeaf608fb1f8487b04ac23168a826bb800d"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ACS_Framework",
+      "referent": 29625,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in StarterCharacterScripts/ACS_Client/ACS_Framework",
+      "file": "exported-place/ServerStorage__26536/LocalScript/ACS_Framework__29625.client.luau",
+      "source_bytes": 82032,
+      "source_sha256": "41542b76fec6a9ca7c61c11282e2397087758f3a2d8cbef982d2b0a61b6d181c"
+    },
+    {
+      "class": "Script",
+      "name": "MedSys_Client",
+      "referent": 29591,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in StarterCharacterScripts/ACS_Client/MedSys_Client",
+      "file": "exported-place/ServerStorage__26536/Script/MedSys_Client__29591.server.luau",
+      "source_bytes": 2494,
+      "source_sha256": "f80edd7eb3e3f508cc78f9bd9593c6f8068a3a469dd16ef868e6169797b5e3af"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MedSys_FX",
+      "referent": 29585,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in StarterCharacterScripts/ACS_Client/MedSys_FX",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MedSys_FX__29585.client.luau",
+      "source_bytes": 6194,
+      "source_sha256": "d8f5565a38c375e9493e6d26c26201ccf09f4d2f039ad632f088cf82d2008953"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ACS_EventHandler",
+      "referent": 29682,
+      "data_model_path": "ServerStorage/ACS_Quarantine/ACS 2.0.1 Official Release/Ungroup in StarterPlayerScripts/ACS_EventHandler",
+      "file": "exported-place/ServerStorage__26536/LocalScript/ACS_EventHandler__29682.client.luau",
+      "source_bytes": 19464,
+      "source_sha256": "80546e9ca81d106c9bcc4040de713ab113b26caed5f9f2afe2ad3e77ea9ffcd9"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29921,
+      "data_model_path": "ServerStorage/ACS_UnusedTools/M18/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29921.module.luau",
+      "source_bytes": 4099,
+      "source_sha256": "b6943dedc3ef0258440037e77016e5d49bdc90a7b596370ec4c06a1d1271aae0"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29920,
+      "data_model_path": "ServerStorage/ACS_UnusedTools/M18/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29920.module.luau",
+      "source_bytes": 2145,
+      "source_sha256": "a7dae67d58c2f54d3e857e03a7fb3f1f7677de171c373ed48009cbd4113d82ff"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_BalanceConfig",
+      "referent": 33159,
+      "data_model_path": "ServerStorage/BLACKWOOD_BalanceConfig",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/BLACKWOOD_BalanceConfig__33159.module.luau",
+      "source_bytes": 13261,
+      "source_sha256": "90e60e6dd572bea1b9619924396485912a9c274e2319a1ffbdf75cd4861d2ce2"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ACS_Framework_BeforeWeaponUpgradesV1",
+      "referent": 33151,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/ACS_Framework_BeforeWeaponUpgradesV1",
+      "file": "exported-place/ServerStorage__26536/LocalScript/ACS_Framework_BeforeWeaponUpgradesV1__33151.client.luau",
+      "source_bytes": 83160,
+      "source_sha256": "f7190c528eb9b34c866a5c2c767eeb518636f9454887d65e813fb18e286d3d09"
+    },
+    {
+      "class": "Script",
+      "name": "ACS_Server_BeforeBalanceV1",
+      "referent": 33147,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/ACS_Server_BeforeBalanceV1",
+      "file": "exported-place/ServerStorage__26536/Script/ACS_Server_BeforeBalanceV1__33147.server.luau",
+      "source_bytes": 38941,
+      "source_sha256": "a868fee7f96c98784d0186a71f761875b0caeebc124cccfa7d1acef2bfd66b28"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_HobgoblinCatalog_BeforeBalanceV1",
+      "referent": 33149,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/BLACKWOOD_HobgoblinCatalog_BeforeBalanceV1",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/BLACKWOOD_HobgoblinCatalog_BeforeBalanceV1__33149.module.luau",
+      "source_bytes": 15114,
+      "source_sha256": "a285fbf93e3998e822b2e3b5f6c778d3ad1d1f8cc803cf2e892295f1c98f286e"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_WeaponCatalog_BeforeBalanceV1",
+      "referent": 33150,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/BLACKWOOD_WeaponCatalog_BeforeBalanceV1",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/BLACKWOOD_WeaponCatalog_BeforeBalanceV1__33150.module.luau",
+      "source_bytes": 2116,
+      "source_sha256": "8f8cd219e8b1882aba8f24dbf458229a43507fbc61c37f66a9646a51cccdb4c1"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "CombatService_BeforeBalanceV1",
+      "referent": 33145,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/CombatService_BeforeBalanceV1",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/CombatService_BeforeBalanceV1__33145.module.luau",
+      "source_bytes": 9514,
+      "source_sha256": "bd703fa4fddcfa938e38535fdab6c4514ab8e842152c3ea3f08ee92636be1c29"
+    },
+    {
+      "class": "Script",
+      "name": "CreatureShooterServer_BeforeBalanceV1",
+      "referent": 33148,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/CreatureShooterServer_BeforeBalanceV1",
+      "file": "exported-place/ServerStorage__26536/Script/CreatureShooterServer_BeforeBalanceV1__33148.server.luau",
+      "source_bytes": 17194,
+      "source_sha256": "a524aad6b77bce0819f1ed8d2acfac8cb853a5c415e1e3cec928804603f0d8aa"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "HK33_ACS_Animations_BeforeWeaponUpgradesV1",
+      "referent": 33155,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/HK33_ACS_Animations_BeforeWeaponUpgradesV1",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/HK33_ACS_Animations_BeforeWeaponUpgradesV1__33155.module.luau",
+      "source_bytes": 10916,
+      "source_sha256": "ffb3cbadfcc6e218d9ebe68a041cd876314b3fa21fc43367e045c0b1f958c545"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "HK416_ACS_Animations_BeforeWeaponUpgradesV1",
+      "referent": 33154,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/HK416_ACS_Animations_BeforeWeaponUpgradesV1",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/HK416_ACS_Animations_BeforeWeaponUpgradesV1__33154.module.luau",
+      "source_bytes": 11160,
+      "source_sha256": "6a1ee4b22843f0ab3a023e10bbac47f54115002c5e62d89b035cb82342298e43"
+    },
+    {
+      "class": "LocalScript",
+      "name": "HobgoblinShopClient_BeforeWeaponUpgradesV1",
+      "referent": 33152,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/HobgoblinShopClient_BeforeWeaponUpgradesV1",
+      "file": "exported-place/ServerStorage__26536/LocalScript/HobgoblinShopClient_BeforeWeaponUpgradesV1__33152.client.luau",
+      "source_bytes": 94187,
+      "source_sha256": "33cc7a60e4d8148700e3655e82f7459d21e9ca64b491867bf5beb66a68f9e647"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "M870_ACS_Animations_BeforeWeaponUpgradesV1",
+      "referent": 33156,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/M870_ACS_Animations_BeforeWeaponUpgradesV1",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/M870_ACS_Animations_BeforeWeaponUpgradesV1__33156.module.luau",
+      "source_bytes": 9476,
+      "source_sha256": "8f18f1e37d7b23fe77ab2175c806402194055d26afbfd208eb9972fd69be6f1a"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "MP5_ACS_Animations_BeforeWeaponUpgradesV1",
+      "referent": 33153,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/MP5_ACS_Animations_BeforeWeaponUpgradesV1",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/MP5_ACS_Animations_BeforeWeaponUpgradesV1__33153.module.luau",
+      "source_bytes": 10921,
+      "source_sha256": "716895c95789ac2e1b2d95292225236ef215a620887d294e8928713cc16cd7d4"
+    },
+    {
+      "class": "Script",
+      "name": "MerchantServer_BeforeBalanceV1",
+      "referent": 33146,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/MerchantServer_BeforeBalanceV1",
+      "file": "exported-place/ServerStorage__26536/Script/MerchantServer_BeforeBalanceV1__33146.server.luau",
+      "source_bytes": 49761,
+      "source_sha256": "32eaa268fcc81bd861d49db31beaf99f0fb1d2371d4b04e5baecef2824f03b83"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "R700_ACS_Animations_BeforeWeaponUpgradesV1",
+      "referent": 33158,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/R700_ACS_Animations_BeforeWeaponUpgradesV1",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/R700_ACS_Animations_BeforeWeaponUpgradesV1__33158.module.luau",
+      "source_bytes": 10856,
+      "source_sha256": "8bc0d39a307aeef500d112a0e90b42a588e2e4f869f5fc81df463625793b2346"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "USP_ACS_Animations_BeforeWeaponUpgradesV1",
+      "referent": 33157,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/USP_ACS_Animations_BeforeWeaponUpgradesV1",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/USP_ACS_Animations_BeforeWeaponUpgradesV1__33157.module.luau",
+      "source_bytes": 9187,
+      "source_sha256": "49899425b6e5e52598ed7ac16056c06916799ddc62b3ebe3faf8a690984ad0eb"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforeBalanceV1",
+      "referent": 33144,
+      "data_model_path": "ServerStorage/BLACKWOOD_Balance_Backup_20261022/ZombieWaveServer_BeforeBalanceV1",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforeBalanceV1__33144.server.luau",
+      "source_bytes": 46143,
+      "source_sha256": "85a3f43f772a8d1d22e3c9c57b51646a8ccaf3b21e25e7dd47565bcab9df2146"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ACS_Framework_BeforeBossHitFix",
+      "referent": 35036,
+      "data_model_path": "ServerStorage/BLACKWOOD_BossDamageWaveSelector_Backup_20261023/ACS_Framework_BeforeBossHitFix",
+      "file": "exported-place/ServerStorage__26536/LocalScript/ACS_Framework_BeforeBossHitFix__35036.client.luau",
+      "source_bytes": 86549,
+      "source_sha256": "96ee52ce6910d254dcd87dfa511c0b2871f3dce3cb810df0a0a4be1abc05c981"
+    },
+    {
+      "class": "Script",
+      "name": "ACS_Server_BeforeBossHitFix",
+      "referent": 34615,
+      "data_model_path": "ServerStorage/BLACKWOOD_BossDamageWaveSelector_Backup_20261023/ACS_Server_BeforeBossHitFix",
+      "file": "exported-place/ServerStorage__26536/Script/ACS_Server_BeforeBossHitFix__34615.server.luau",
+      "source_bytes": 38871,
+      "source_sha256": "4825a868913648e5cd7a392c5cfd4652d53a7c4b67d1e42d4fed0f5ed67e4306"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BossCinematicClient_BeforeWeaponHide",
+      "referent": 34613,
+      "data_model_path": "ServerStorage/BLACKWOOD_BossDamageWaveSelector_Backup_20261023/BossCinematicClient_BeforeWeaponHide",
+      "file": "exported-place/ServerStorage__26536/LocalScript/BossCinematicClient_BeforeWeaponHide__34613.client.luau",
+      "source_bytes": 10108,
+      "source_sha256": "1d5ba9b97ecfd656dc83b3b2218ddf0bb381353d705974e878282ce2d62f468a"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "CombatService_BeforeBossFailsafe",
+      "referent": 34616,
+      "data_model_path": "ServerStorage/BLACKWOOD_BossDamageWaveSelector_Backup_20261023/CombatService_BeforeBossFailsafe",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/CombatService_BeforeBossFailsafe__34616.module.luau",
+      "source_bytes": 21765,
+      "source_sha256": "c100be4d49b50b3317913100157308b8c3716ddea586fdd1511019bc8a4be3b4"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "KingBossController_BeforeDamageFailsafe",
+      "referent": 34617,
+      "data_model_path": "ServerStorage/BLACKWOOD_BossDamageWaveSelector_Backup_20261023/KingBossController_BeforeDamageFailsafe",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/KingBossController_BeforeDamageFailsafe__34617.module.luau",
+      "source_bytes": 26613,
+      "source_sha256": "7de4706cb5b51528a990a70e16f68e275db18338b287164723d987921cba1e32"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_BeforeWaveSelector",
+      "referent": 34612,
+      "data_model_path": "ServerStorage/BLACKWOOD_BossDamageWaveSelector_Backup_20261023/MainMenu_BeforeWaveSelector",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_BeforeWaveSelector__34612.client.luau",
+      "source_bytes": 60425,
+      "source_sha256": "e9ecc61bfcf65abd2296f1ae7334da706a3e18cd843ad7de342f4c4c63c24a97"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforeWaveSelector",
+      "referent": 34614,
+      "data_model_path": "ServerStorage/BLACKWOOD_BossDamageWaveSelector_Backup_20261023/ZombieWaveServer_BeforeWaveSelector",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforeWaveSelector__34614.server.luau",
+      "source_bytes": 51196,
+      "source_sha256": "1c980473281361b9ab8fc36a689ddfb140345154548f515e9d7592cf0a0f21ed"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BLACKWOOD_CommonInfectedAnimator",
+      "referent": 35085,
+      "data_model_path": "ServerStorage/BLACKWOOD_CommonAnimationV2_Backup_20261031/BLACKWOOD_CommonInfectedAnimator",
+      "file": "exported-place/ServerStorage__26536/LocalScript/BLACKWOOD_CommonInfectedAnimator__35085.client.luau",
+      "source_bytes": 11868,
+      "source_sha256": "9fc838c03dc12ec4dc07a9382ca5f065e162d99e66663cbf728f4e6812f9559a"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "CommonInfectedController",
+      "referent": 35086,
+      "data_model_path": "ServerStorage/BLACKWOOD_CommonAnimationV2_Backup_20261031/CommonInfectedController",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/CommonInfectedController__35086.module.luau",
+      "source_bytes": 15072,
+      "source_sha256": "803a1aebdaa83206c093f92dea38af31ccd064f1fbb57fcbc767c16b2d83f9a3"
+    },
+    {
+      "class": "Script",
+      "name": "ACS_Server",
+      "referent": 33094,
+      "data_model_path": "ServerStorage/BLACKWOOD_Hobgoblin_Backup_20261021/ACS_Server",
+      "file": "exported-place/ServerStorage__26536/Script/ACS_Server__33094.server.luau",
+      "source_bytes": 38704,
+      "source_sha256": "6a1ba66432b83ea99ad4dc9d73000abee829a565b3ee7248bad98d9684695b21"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_WeaponCatalog",
+      "referent": 33096,
+      "data_model_path": "ServerStorage/BLACKWOOD_Hobgoblin_Backup_20261021/BLACKWOOD_WeaponCatalog",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/BLACKWOOD_WeaponCatalog__33096.module.luau",
+      "source_bytes": 2116,
+      "source_sha256": "8f8cd219e8b1882aba8f24dbf458229a43507fbc61c37f66a9646a51cccdb4c1"
+    },
+    {
+      "class": "Script",
+      "name": "CreatureShooterServer",
+      "referent": 33091,
+      "data_model_path": "ServerStorage/BLACKWOOD_Hobgoblin_Backup_20261021/CreatureShooterServer",
+      "file": "exported-place/ServerStorage__26536/Script/CreatureShooterServer__33091.server.luau",
+      "source_bytes": 16335,
+      "source_sha256": "d8ccfd2a33316b2266616bfb6c7833870207b6aa16d092d25222072518f62ce4"
+    },
+    {
+      "class": "Script",
+      "name": "PlayerDataServer",
+      "referent": 33093,
+      "data_model_path": "ServerStorage/BLACKWOOD_Hobgoblin_Backup_20261021/PlayerDataServer",
+      "file": "exported-place/ServerStorage__26536/Script/PlayerDataServer__33093.server.luau",
+      "source_bytes": 2902,
+      "source_sha256": "09e62d82ff1f2a3a5b0b488a50b4e6d427adc151de34826e6eef5da9f08ccbf4"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "TorcedorController",
+      "referent": 33095,
+      "data_model_path": "ServerStorage/BLACKWOOD_Hobgoblin_Backup_20261021/TorcedorController",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/TorcedorController__33095.module.luau",
+      "source_bytes": 16864,
+      "source_sha256": "92717907d30c2e8fa6a2d1bf8bcb3fc96a4a7538b382cf37899ed0a51cef149c"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer",
+      "referent": 33092,
+      "data_model_path": "ServerStorage/BLACKWOOD_Hobgoblin_Backup_20261021/ZombieWaveServer",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer__33092.server.luau",
+      "source_bytes": 45493,
+      "source_sha256": "fd8f1a6b8a5ee7eaede8e272662a5b2ac77d2072802568d8755087ff9d787665"
+    },
+    {
+      "class": "Script",
+      "name": "ACS_Server",
+      "referent": 35082,
+      "data_model_path": "ServerStorage/BLACKWOOD_InfectadoComumV1_Backup_20261031/ACS_Server",
+      "file": "exported-place/ServerStorage__26536/Script/ACS_Server__35082.server.luau",
+      "source_bytes": 38871,
+      "source_sha256": "4825a868913648e5cd7a392c5cfd4652d53a7c4b67d1e42d4fed0f5ed67e4306"
+    },
+    {
+      "class": "Script",
+      "name": "CreatureShooterServer",
+      "referent": 35083,
+      "data_model_path": "ServerStorage/BLACKWOOD_InfectadoComumV1_Backup_20261031/CreatureShooterServer",
+      "file": "exported-place/ServerStorage__26536/Script/CreatureShooterServer__35083.server.luau",
+      "source_bytes": 18336,
+      "source_sha256": "44101a98c32c9cc5e1a5ed94d5cc0c54601892c8bf3d2545e0de08fdea5ea5f1"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer",
+      "referent": 35081,
+      "data_model_path": "ServerStorage/BLACKWOOD_InfectadoComumV1_Backup_20261031/ZombieWaveServer",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer__35081.server.luau",
+      "source_bytes": 51306,
+      "source_sha256": "00f5223eadd8746a1871e34acfd7da6b22f41e4793d9425fff1f33510e691610"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_BalanceConfig_BeforeCinematic",
+      "referent": 34596,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBossCinematic_Backup_20261023/BLACKWOOD_BalanceConfig_BeforeCinematic",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/BLACKWOOD_BalanceConfig_BeforeCinematic__34596.module.luau",
+      "source_bytes": 11996,
+      "source_sha256": "564abcbf51410e2322c80a5dec99421c8721f89c768b256693589dbe97577738"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_KingBossController_BeforeCinematic",
+      "referent": 34595,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBossCinematic_Backup_20261023/BLACKWOOD_KingBossController_BeforeCinematic",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/BLACKWOOD_KingBossController_BeforeCinematic__34595.module.luau",
+      "source_bytes": 8561,
+      "source_sha256": "ef4b5fb354a44c6e4c17e9b173edf0c85a4b376d4fe5d70163910489da316992"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BossSealCinematicClient_BeforeCinematic",
+      "referent": 34600,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBossCinematic_Backup_20261023/BossSealCinematicClient_BeforeCinematic",
+      "file": "exported-place/ServerStorage__26536/LocalScript/BossSealCinematicClient_BeforeCinematic__34600.client.luau",
+      "source_bytes": 2588,
+      "source_sha256": "068f36ae8db43bef67317f29b7f1e4ba79b2ae45bf757ee6bf1d15e9f4638a9f"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "CombatService_BeforeCinematic",
+      "referent": 34598,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBossCinematic_Backup_20261023/CombatService_BeforeCinematic",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/CombatService_BeforeCinematic__34598.module.luau",
+      "source_bytes": 21298,
+      "source_sha256": "8eee05d6cd6a5d8a11b6346346096729be16bd1ae5a77224a5a103e5eda4fafd"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ZombieModeHUD_BeforeCinematic",
+      "referent": 34599,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBossCinematic_Backup_20261023/ZombieModeHUD_BeforeCinematic",
+      "file": "exported-place/ServerStorage__26536/LocalScript/ZombieModeHUD_BeforeCinematic__34599.client.luau",
+      "source_bytes": 16048,
+      "source_sha256": "fc017ea99079f9bbf20fc091a47d2205e691dd6a016aa94fc8b2c3abf3de3fca"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforeCinematic",
+      "referent": 34597,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBossCinematic_Backup_20261023/ZombieWaveServer_BeforeCinematic",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforeCinematic__34597.server.luau",
+      "source_bytes": 51321,
+      "source_sha256": "caac26454a9f2b851a9a44bf98011af22b8fefbcc4bbd7a3154a94e02de82820"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_KingBossController",
+      "referent": 34125,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBossController",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/BLACKWOOD_KingBossController__34125.module.luau",
+      "source_bytes": 26931,
+      "source_sha256": "f30bc9867b7394554e0674693b01a0104b55c3bd683c794baac50f54c3298892"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_BalanceConfig_BeforeKingBoss",
+      "referent": 34121,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/BLACKWOOD_BalanceConfig_BeforeKingBoss",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/BLACKWOOD_BalanceConfig_BeforeKingBoss__34121.module.luau",
+      "source_bytes": 11780,
+      "source_sha256": "ee99b19230c9806df21cff0959478964b434f88851c33a6a3b2315760764fea7"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "CombatService_BeforeKingBoss",
+      "referent": 34122,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/CombatService_BeforeKingBoss",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/CombatService_BeforeKingBoss__34122.module.luau",
+      "source_bytes": 20494,
+      "source_sha256": "69260792b4ef23f8b468bddf86573075efc366b9fc9c8dcc3db5e23a86b1411f"
+    },
+    {
+      "class": "Script",
+      "name": "AimScript",
+      "referent": 33370,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Engine/AimScript",
+      "file": "exported-place/ServerStorage__26536/Script/AimScript__33370.server.luau",
+      "source_bytes": 1620,
+      "source_sha256": "3cacefad7f3719610c81e6ef5823764a7462bd39f91082c9e0077d6a651d7cbc"
+    },
+    {
+      "class": "Script",
+      "name": "AimScript",
+      "referent": 33502,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Engine/AimScript",
+      "file": "exported-place/ServerStorage__26536/Script/AimScript__33502.server.luau",
+      "source_bytes": 1620,
+      "source_sha256": "3cacefad7f3719610c81e6ef5823764a7462bd39f91082c9e0077d6a651d7cbc"
+    },
+    {
+      "class": "Script",
+      "name": "BloodScript",
+      "referent": 33374,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Engine/BloodScript",
+      "file": "exported-place/ServerStorage__26536/Script/BloodScript__33374.server.luau",
+      "source_bytes": 1176,
+      "source_sha256": "d33d57f613547d32d7575342e9cf6e91a7164f143c7d70a49f23f8669a4d955d"
+    },
+    {
+      "class": "Script",
+      "name": "BloodScript",
+      "referent": 33375,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Engine/BloodScript",
+      "file": "exported-place/ServerStorage__26536/Script/BloodScript__33375.server.luau",
+      "source_bytes": 1176,
+      "source_sha256": "d33d57f613547d32d7575342e9cf6e91a7164f143c7d70a49f23f8669a4d955d"
+    },
+    {
+      "class": "Script",
+      "name": "BloodScript",
+      "referent": 33506,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Engine/BloodScript",
+      "file": "exported-place/ServerStorage__26536/Script/BloodScript__33506.server.luau",
+      "source_bytes": 1176,
+      "source_sha256": "d33d57f613547d32d7575342e9cf6e91a7164f143c7d70a49f23f8669a4d955d"
+    },
+    {
+      "class": "Script",
+      "name": "BloodScript",
+      "referent": 33507,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Engine/BloodScript",
+      "file": "exported-place/ServerStorage__26536/Script/BloodScript__33507.server.luau",
+      "source_bytes": 1176,
+      "source_sha256": "d33d57f613547d32d7575342e9cf6e91a7164f143c7d70a49f23f8669a4d955d"
+    },
+    {
+      "class": "Script",
+      "name": "Health",
+      "referent": 33377,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Engine/Health",
+      "file": "exported-place/ServerStorage__26536/Script/Health__33377.server.luau",
+      "source_bytes": 859,
+      "source_sha256": "8f15725b52107d9af89422970b6ae69ed8a4ce606ba8f4b72a137981ffba1c9f"
+    },
+    {
+      "class": "Script",
+      "name": "Health",
+      "referent": 33509,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Engine/Health",
+      "file": "exported-place/ServerStorage__26536/Script/Health__33509.server.luau",
+      "source_bytes": 859,
+      "source_sha256": "8f15725b52107d9af89422970b6ae69ed8a4ce606ba8f4b72a137981ffba1c9f"
+    },
+    {
+      "class": "Script",
+      "name": "HealthScript v2.0",
+      "referent": 33376,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Engine/HealthScript v2.0",
+      "file": "exported-place/ServerStorage__26536/Script/HealthScript v2.0__33376.server.luau",
+      "source_bytes": 820,
+      "source_sha256": "047be71ddeff7dbe3e90bb5c4b28eaa68a1aa12f5cebc488ae34c67a21212a8d"
+    },
+    {
+      "class": "Script",
+      "name": "HealthScript v2.0",
+      "referent": 33508,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Engine/HealthScript v2.0",
+      "file": "exported-place/ServerStorage__26536/Script/HealthScript v2.0__33508.server.luau",
+      "source_bytes": 820,
+      "source_sha256": "047be71ddeff7dbe3e90bb5c4b28eaa68a1aa12f5cebc488ae34c67a21212a8d"
+    },
+    {
+      "class": "Script",
+      "name": "AimScript",
+      "referent": 33406,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Gatling gun enplacment/Base/AimScript",
+      "file": "exported-place/ServerStorage__26536/Script/AimScript__33406.server.luau",
+      "source_bytes": 1622,
+      "source_sha256": "428bfba4e584d5865d928b7f9502194a2ff34449a00987f9d9abc5fda1e4cda8"
+    },
+    {
+      "class": "Script",
+      "name": "AimScript",
+      "referent": 33468,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Gatling gun enplacment/Base/AimScript",
+      "file": "exported-place/ServerStorage__26536/Script/AimScript__33468.server.luau",
+      "source_bytes": 1622,
+      "source_sha256": "428bfba4e584d5865d928b7f9502194a2ff34449a00987f9d9abc5fda1e4cda8"
+    },
+    {
+      "class": "Script",
+      "name": "CannonBall",
+      "referent": 33400,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Gatling gun enplacment/Switch/CannonBall",
+      "file": "exported-place/ServerStorage__26536/Script/CannonBall__33400.server.luau",
+      "source_bytes": 965,
+      "source_sha256": "13d545ac6b4f15c5939e6c8c3d06a496438ecbed044c07197f7bd1b9b8a36930"
+    },
+    {
+      "class": "Script",
+      "name": "CannonBall",
+      "referent": 33462,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Gatling gun enplacment/Switch/CannonBall",
+      "file": "exported-place/ServerStorage__26536/Script/CannonBall__33462.server.luau",
+      "source_bytes": 965,
+      "source_sha256": "13d545ac6b4f15c5939e6c8c3d06a496438ecbed044c07197f7bd1b9b8a36930"
+    },
+    {
+      "class": "Script",
+      "name": "FireGun",
+      "referent": 33399,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Gatling gun enplacment/Switch/FireGun",
+      "file": "exported-place/ServerStorage__26536/Script/FireGun__33399.server.luau",
+      "source_bytes": 2969,
+      "source_sha256": "f1d33f56793defc8a7a51d4d2f3411539587e1203a8210017cc86ab2bf4b67d2"
+    },
+    {
+      "class": "Script",
+      "name": "FireGun",
+      "referent": 33461,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_Original/Gatling gun enplacment/Switch/FireGun",
+      "file": "exported-place/ServerStorage__26536/Script/FireGun__33461.server.luau",
+      "source_bytes": 2969,
+      "source_sha256": "f1d33f56793defc8a7a51d4d2f3411539587e1203a8210017cc86ab2bf4b67d2"
+    },
+    {
+      "class": "Script",
+      "name": "AimScript",
+      "referent": 33850,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Engine/AimScript",
+      "file": "exported-place/ServerStorage__26536/Script/AimScript__33850.server.luau",
+      "source_bytes": 1620,
+      "source_sha256": "3cacefad7f3719610c81e6ef5823764a7462bd39f91082c9e0077d6a651d7cbc"
+    },
+    {
+      "class": "Script",
+      "name": "AimScript",
+      "referent": 33982,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Engine/AimScript",
+      "file": "exported-place/ServerStorage__26536/Script/AimScript__33982.server.luau",
+      "source_bytes": 1620,
+      "source_sha256": "3cacefad7f3719610c81e6ef5823764a7462bd39f91082c9e0077d6a651d7cbc"
+    },
+    {
+      "class": "Script",
+      "name": "BloodScript",
+      "referent": 33854,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Engine/BloodScript",
+      "file": "exported-place/ServerStorage__26536/Script/BloodScript__33854.server.luau",
+      "source_bytes": 1176,
+      "source_sha256": "d33d57f613547d32d7575342e9cf6e91a7164f143c7d70a49f23f8669a4d955d"
+    },
+    {
+      "class": "Script",
+      "name": "BloodScript",
+      "referent": 33855,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Engine/BloodScript",
+      "file": "exported-place/ServerStorage__26536/Script/BloodScript__33855.server.luau",
+      "source_bytes": 1176,
+      "source_sha256": "d33d57f613547d32d7575342e9cf6e91a7164f143c7d70a49f23f8669a4d955d"
+    },
+    {
+      "class": "Script",
+      "name": "BloodScript",
+      "referent": 33986,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Engine/BloodScript",
+      "file": "exported-place/ServerStorage__26536/Script/BloodScript__33986.server.luau",
+      "source_bytes": 1176,
+      "source_sha256": "d33d57f613547d32d7575342e9cf6e91a7164f143c7d70a49f23f8669a4d955d"
+    },
+    {
+      "class": "Script",
+      "name": "BloodScript",
+      "referent": 33987,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Engine/BloodScript",
+      "file": "exported-place/ServerStorage__26536/Script/BloodScript__33987.server.luau",
+      "source_bytes": 1176,
+      "source_sha256": "d33d57f613547d32d7575342e9cf6e91a7164f143c7d70a49f23f8669a4d955d"
+    },
+    {
+      "class": "Script",
+      "name": "Health",
+      "referent": 33857,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Engine/Health",
+      "file": "exported-place/ServerStorage__26536/Script/Health__33857.server.luau",
+      "source_bytes": 859,
+      "source_sha256": "8f15725b52107d9af89422970b6ae69ed8a4ce606ba8f4b72a137981ffba1c9f"
+    },
+    {
+      "class": "Script",
+      "name": "Health",
+      "referent": 33989,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Engine/Health",
+      "file": "exported-place/ServerStorage__26536/Script/Health__33989.server.luau",
+      "source_bytes": 859,
+      "source_sha256": "8f15725b52107d9af89422970b6ae69ed8a4ce606ba8f4b72a137981ffba1c9f"
+    },
+    {
+      "class": "Script",
+      "name": "HealthScript v2.0",
+      "referent": 33856,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Engine/HealthScript v2.0",
+      "file": "exported-place/ServerStorage__26536/Script/HealthScript v2.0__33856.server.luau",
+      "source_bytes": 820,
+      "source_sha256": "047be71ddeff7dbe3e90bb5c4b28eaa68a1aa12f5cebc488ae34c67a21212a8d"
+    },
+    {
+      "class": "Script",
+      "name": "HealthScript v2.0",
+      "referent": 33988,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Engine/HealthScript v2.0",
+      "file": "exported-place/ServerStorage__26536/Script/HealthScript v2.0__33988.server.luau",
+      "source_bytes": 820,
+      "source_sha256": "047be71ddeff7dbe3e90bb5c4b28eaa68a1aa12f5cebc488ae34c67a21212a8d"
+    },
+    {
+      "class": "Script",
+      "name": "AimScript",
+      "referent": 33886,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Gatling gun enplacment/Base/AimScript",
+      "file": "exported-place/ServerStorage__26536/Script/AimScript__33886.server.luau",
+      "source_bytes": 1622,
+      "source_sha256": "428bfba4e584d5865d928b7f9502194a2ff34449a00987f9d9abc5fda1e4cda8"
+    },
+    {
+      "class": "Script",
+      "name": "AimScript",
+      "referent": 33948,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Gatling gun enplacment/Base/AimScript",
+      "file": "exported-place/ServerStorage__26536/Script/AimScript__33948.server.luau",
+      "source_bytes": 1622,
+      "source_sha256": "428bfba4e584d5865d928b7f9502194a2ff34449a00987f9d9abc5fda1e4cda8"
+    },
+    {
+      "class": "Script",
+      "name": "CannonBall",
+      "referent": 33880,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Gatling gun enplacment/Switch/CannonBall",
+      "file": "exported-place/ServerStorage__26536/Script/CannonBall__33880.server.luau",
+      "source_bytes": 965,
+      "source_sha256": "13d545ac6b4f15c5939e6c8c3d06a496438ecbed044c07197f7bd1b9b8a36930"
+    },
+    {
+      "class": "Script",
+      "name": "CannonBall",
+      "referent": 33942,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Gatling gun enplacment/Switch/CannonBall",
+      "file": "exported-place/ServerStorage__26536/Script/CannonBall__33942.server.luau",
+      "source_bytes": 965,
+      "source_sha256": "13d545ac6b4f15c5939e6c8c3d06a496438ecbed044c07197f7bd1b9b8a36930"
+    },
+    {
+      "class": "Script",
+      "name": "FireGun",
+      "referent": 33879,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Gatling gun enplacment/Switch/FireGun",
+      "file": "exported-place/ServerStorage__26536/Script/FireGun__33879.server.luau",
+      "source_bytes": 2969,
+      "source_sha256": "f1d33f56793defc8a7a51d4d2f3411539587e1203a8210017cc86ab2bf4b67d2"
+    },
+    {
+      "class": "Script",
+      "name": "FireGun",
+      "referent": 33941,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/King Zombie Mini-Boss_WorkspaceOriginal/Gatling gun enplacment/Switch/FireGun",
+      "file": "exported-place/ServerStorage__26536/Script/FireGun__33941.server.luau",
+      "source_bytes": 2969,
+      "source_sha256": "f1d33f56793defc8a7a51d4d2f3411539587e1203a8210017cc86ab2bf4b67d2"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ZombieModeHUD_BeforeKingBoss",
+      "referent": 34124,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/ZombieModeHUD_BeforeKingBoss",
+      "file": "exported-place/ServerStorage__26536/LocalScript/ZombieModeHUD_BeforeKingBoss__34124.client.luau",
+      "source_bytes": 13016,
+      "source_sha256": "26bd78562592d08aa91ea01a7572a3707c19817f8d191e24867b1f6bcea25cc1"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforeKingBoss",
+      "referent": 34123,
+      "data_model_path": "ServerStorage/BLACKWOOD_KingBoss_Backup_20261022/ZombieWaveServer_BeforeKingBoss",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforeKingBoss__34123.server.luau",
+      "source_bytes": 47368,
+      "source_sha256": "45439081c21a1b458e7672b49823f8431049c43943a7d5ad77ee5330ee1f0145"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_BeforeCinematicLighting",
+      "referent": 33089,
+      "data_model_path": "ServerStorage/BLACKWOOD_Lighting_Backup_20261021/MainMenu_BeforeCinematicLighting",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_BeforeCinematicLighting__33089.client.luau",
+      "source_bytes": 58611,
+      "source_sha256": "5ff95f4dfd9b1ff17f8563d6fa387f72b915cbf3440f1773564396d958057b76"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ACS_Framework_BeforeShotgunFix",
+      "referent": 34127,
+      "data_model_path": "ServerStorage/BLACKWOOD_ShotgunWave14_Backup_20261022/ACS_Framework_BeforeShotgunFix",
+      "file": "exported-place/ServerStorage__26536/LocalScript/ACS_Framework_BeforeShotgunFix__34127.client.luau",
+      "source_bytes": 86557,
+      "source_sha256": "b33d540c06b385960caf07d2084face422a3d25f9cac68b93e963e8e5909f85c"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_BeforeWave14Test",
+      "referent": 34129,
+      "data_model_path": "ServerStorage/BLACKWOOD_ShotgunWave14_Backup_20261022/MainMenu_BeforeWave14Test",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_BeforeWave14Test__34129.client.luau",
+      "source_bytes": 58608,
+      "source_sha256": "7b435a9138619dbba9cf4f852bbba1812f773dd5fc6de7be5651621fab37bd20"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforeWave14Test",
+      "referent": 34128,
+      "data_model_path": "ServerStorage/BLACKWOOD_ShotgunWave14_Backup_20261022/ZombieWaveServer_BeforeWave14Test",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforeWave14Test__34128.server.luau",
+      "source_bytes": 51071,
+      "source_sha256": "d729477713e72c355803668743b427055c2ee2fcbcb697ccc7db437315acb816"
+    },
+    {
+      "class": "Script",
+      "name": "ACS_Server",
+      "referent": 32982,
+      "data_model_path": "ServerStorage/BLACKWOOD_TorcedorAnimationV2_Backup_20261020/ACS_Server",
+      "file": "exported-place/ServerStorage__26536/Script/ACS_Server__32982.server.luau",
+      "source_bytes": 38345,
+      "source_sha256": "55c173e239098ae7a24887bc795959603dbab5b438319698d5b0abbccb1b1567"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BLACKWOOD_TorcedorAnimator",
+      "referent": 32980,
+      "data_model_path": "ServerStorage/BLACKWOOD_TorcedorAnimationV2_Backup_20261020/BLACKWOOD_TorcedorAnimator",
+      "file": "exported-place/ServerStorage__26536/LocalScript/BLACKWOOD_TorcedorAnimator__32980.client.luau",
+      "source_bytes": 10247,
+      "source_sha256": "eaf8dfcbe7a4f016b953bac88351d9459e3deb2c4ae1c807a47e2e536fd4332f"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "TorcedorController",
+      "referent": 32983,
+      "data_model_path": "ServerStorage/BLACKWOOD_TorcedorAnimationV2_Backup_20261020/TorcedorController",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/TorcedorController__32983.module.luau",
+      "source_bytes": 16864,
+      "source_sha256": "92717907d30c2e8fa6a2d1bf8bcb3fc96a4a7538b382cf37899ed0a51cef149c"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer",
+      "referent": 32981,
+      "data_model_path": "ServerStorage/BLACKWOOD_TorcedorAnimationV2_Backup_20261020/ZombieWaveServer",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer__32981.server.luau",
+      "source_bytes": 45235,
+      "source_sha256": "4040c2a41852f265a99763a1a1877fc9f781c01be68f33ae697e4f45b7415d3b"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BLACKWOOD_TorcedorAnimator_BeforeExactVisual",
+      "referent": 32974,
+      "data_model_path": "ServerStorage/BLACKWOOD_TorcedorExact_Backup_20261020/BLACKWOOD_TorcedorAnimator_BeforeExactVisual",
+      "file": "exported-place/ServerStorage__26536/LocalScript/BLACKWOOD_TorcedorAnimator_BeforeExactVisual__32974.client.luau",
+      "source_bytes": 8925,
+      "source_sha256": "8e0c76b45f9d780eca637a9e85e22b87ce77f08ac14bd6f76153cbb5e48a699f"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforeExactVisual",
+      "referent": 32975,
+      "data_model_path": "ServerStorage/BLACKWOOD_TorcedorExact_Backup_20261020/ZombieWaveServer_BeforeExactVisual",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforeExactVisual__32975.server.luau",
+      "source_bytes": 40338,
+      "source_sha256": "4a028fd651576fa089617527053ddcd28cde2be695320125c42a998749a0b61c"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforeExtractionRecovery",
+      "referent": 32978,
+      "data_model_path": "ServerStorage/BLACKWOOD_TorcedorWaveSpawn_Backup_20261020/ZombieWaveServer_BeforeExtractionRecovery",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforeExtractionRecovery__32978.server.luau",
+      "source_bytes": 44155,
+      "source_sha256": "a4f49848ac3de90c3ee29798020724ed22f24558cd8531b8c8cfe8f80e574c75"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforePlayerRadiusSpawn",
+      "referent": 32977,
+      "data_model_path": "ServerStorage/BLACKWOOD_TorcedorWaveSpawn_Backup_20261020/ZombieWaveServer_BeforePlayerRadiusSpawn",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforePlayerRadiusSpawn__32977.server.luau",
+      "source_bytes": 40388,
+      "source_sha256": "85c4a9026851a51a13ae4ceda33760931e0c6099a032609746ce4805a7c5e7ee"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforeTorcedor",
+      "referent": 30574,
+      "data_model_path": "ServerStorage/BLACKWOOD_Torcedor_Backup_20261019/ZombieWaveServer_BeforeTorcedor",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforeTorcedor__30574.server.luau",
+      "source_bytes": 37813,
+      "source_sha256": "25db0a42e5e108f012d1085c1d6f2627ae5b56b681f8394ec623f862844ff086"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_ArsenalOperatorPreview_20261018",
+      "referent": 29926,
+      "data_model_path": "ServerStorage/BLACKWOOD_UI_Backups/MainMenu_ArsenalOperatorPreview_20261018",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_ArsenalOperatorPreview_20261018__29926.client.luau",
+      "source_bytes": 49818,
+      "source_sha256": "db0257cb8764764782ad5b6a3a8776e06f6d21c128ba10714dc1b73b7d2309e8"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_BarnCharacter3DToggle_20261018",
+      "referent": 29928,
+      "data_model_path": "ServerStorage/BLACKWOOD_UI_Backups/MainMenu_BarnCharacter3DToggle_20261018",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_BarnCharacter3DToggle_20261018__29928.client.luau",
+      "source_bytes": 54186,
+      "source_sha256": "65d18c611a66a2d357cf5d0072b759fdaf449b68370e9a20096205c54bda1449"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_BeforeArsenalOperatorPreview_20261018",
+      "referent": 29925,
+      "data_model_path": "ServerStorage/BLACKWOOD_UI_Backups/MainMenu_BeforeArsenalOperatorPreview_20261018",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_BeforeArsenalOperatorPreview_20261018__29925.client.luau",
+      "source_bytes": 38275,
+      "source_sha256": "c49357efef33d21fa77af1ba60653b06fc3c192b45f28fc291febb05e7a7ba8e"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_BeforeBarnToggle_20261018",
+      "referent": 29927,
+      "data_model_path": "ServerStorage/BLACKWOOD_UI_Backups/MainMenu_BeforeBarnToggle_20261018",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_BeforeBarnToggle_20261018__29927.client.luau",
+      "source_bytes": 49818,
+      "source_sha256": "db0257cb8764764782ad5b6a3a8776e06f6d21c128ba10714dc1b73b7d2309e8"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_BeforePersistentArsenalLobby_20261018",
+      "referent": 29929,
+      "data_model_path": "ServerStorage/BLACKWOOD_UI_Backups/MainMenu_BeforePersistentArsenalLobby_20261018",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_BeforePersistentArsenalLobby_20261018__29929.client.luau",
+      "source_bytes": 54186,
+      "source_sha256": "65d18c611a66a2d357cf5d0072b759fdaf449b68370e9a20096205c54bda1449"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_Cinematic_Initial_20261018",
+      "referent": 29924,
+      "data_model_path": "ServerStorage/BLACKWOOD_UI_Backups/MainMenu_Cinematic_Initial_20261018",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_Cinematic_Initial_20261018__29924.client.luau",
+      "source_bytes": 38275,
+      "source_sha256": "c49357efef33d21fa77af1ba60653b06fc3c192b45f28fc291febb05e7a7ba8e"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_Olive_PreCinematic_20261018",
+      "referent": 29923,
+      "data_model_path": "ServerStorage/BLACKWOOD_UI_Backups/MainMenu_Olive_PreCinematic_20261018",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_Olive_PreCinematic_20261018__29923.client.luau",
+      "source_bytes": 26457,
+      "source_sha256": "0fd3e191d49845b2027631499ad3641849707a973d1dd020b8e25083565cb932"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_PersistentArsenalLobby_20261019",
+      "referent": 29930,
+      "data_model_path": "ServerStorage/BLACKWOOD_UI_Backups/MainMenu_PersistentArsenalLobby_20261019",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_PersistentArsenalLobby_20261019__29930.client.luau",
+      "source_bytes": 57046,
+      "source_sha256": "8dc6e88b9d489d3b48264c1cb770ec4f48ef980e299f30b49d519c70c7866378"
+    },
+    {
+      "class": "Script",
+      "name": "CreatureShooterServer_BeforeSixWeapons",
+      "referent": 29933,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Backup_20261019/CreatureShooterServer_BeforeSixWeapons",
+      "file": "exported-place/ServerStorage__26536/Script/CreatureShooterServer_BeforeSixWeapons__29933.server.luau",
+      "source_bytes": 13837,
+      "source_sha256": "b98b600a46e64b880128ef39f86407c144a9b38c6b43defc4cb304fcefba916b"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu_BeforeSixWeapons",
+      "referent": 29932,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Backup_20261019/MainMenu_BeforeSixWeapons",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu_BeforeSixWeapons__29932.client.luau",
+      "source_bytes": 57046,
+      "source_sha256": "8dc6e88b9d489d3b48264c1cb770ec4f48ef980e299f30b49d519c70c7866378"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29941,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Backup_20261019/WeaponTemplates_BeforeSixWeapons/HK416/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29941.module.luau",
+      "source_bytes": 11160,
+      "source_sha256": "6a1ee4b22843f0ab3a023e10bbac47f54115002c5e62d89b035cb82342298e43"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29940,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Backup_20261019/WeaponTemplates_BeforeSixWeapons/HK416/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29940.module.luau",
+      "source_bytes": 2199,
+      "source_sha256": "05479fe5d49e77ac88bb7ad7b63b9af2afe19e1435a3c61879af8f0fe7ffc7b3"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 29937,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Backup_20261019/WeaponTemplates_BeforeSixWeapons/MP5/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__29937.module.luau",
+      "source_bytes": 10921,
+      "source_sha256": "716895c95789ac2e1b2d95292225236ef215a620887d294e8928713cc16cd7d4"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 29938,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Backup_20261019/WeaponTemplates_BeforeSixWeapons/MP5/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__29938.module.luau",
+      "source_bytes": 2175,
+      "source_sha256": "a900c6775f4bd60773f12622bc34e2670eda20b051e11474d8d7bf7b02ba12de"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer_BeforeSixWeapons",
+      "referent": 29934,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Backup_20261019/ZombieWaveServer_BeforeSixWeapons",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer_BeforeSixWeapons__29934.server.luau",
+      "source_bytes": 37652,
+      "source_sha256": "a7c9f2f5b2980961dfb79a58c75496a99565122184bf9d8c5efc5070958a317a"
+    },
+    {
+      "class": "Script",
+      "name": "ACS_Server",
+      "referent": 30178,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/ACS_Server",
+      "file": "exported-place/ServerStorage__26536/Script/ACS_Server__30178.server.luau",
+      "source_bytes": 38345,
+      "source_sha256": "55c173e239098ae7a24887bc795959603dbab5b438319698d5b0abbccb1b1567"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "BLACKWOOD_WeaponCatalog",
+      "referent": 30174,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/BLACKWOOD_WeaponCatalog",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/BLACKWOOD_WeaponCatalog__30174.module.luau",
+      "source_bytes": 2116,
+      "source_sha256": "8f8cd219e8b1882aba8f24dbf458229a43507fbc61c37f66a9646a51cccdb4c1"
+    },
+    {
+      "class": "Script",
+      "name": "CreatureShooterServer",
+      "referent": 30176,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/CreatureShooterServer",
+      "file": "exported-place/ServerStorage__26536/Script/CreatureShooterServer__30176.server.luau",
+      "source_bytes": 15307,
+      "source_sha256": "ee93b695a0e220ee71f748e9ca6b40a3df85d8e89fa8fb64f20682ad495e5dc5"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu",
+      "referent": 30175,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/MainMenu",
+      "file": "exported-place/ServerStorage__26536/LocalScript/MainMenu__30175.client.luau",
+      "source_bytes": 58611,
+      "source_sha256": "5ff95f4dfd9b1ff17f8563d6fa387f72b915cbf3440f1773564396d958057b76"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 30197,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/HK33/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__30197.module.luau",
+      "source_bytes": 10916,
+      "source_sha256": "ffb3cbadfcc6e218d9ebe68a041cd876314b3fa21fc43367e045c0b1f958c545"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 30196,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/HK33/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__30196.module.luau",
+      "source_bytes": 2201,
+      "source_sha256": "1f6826e6cc577c63483ab0e6b6092e4b2de5e44a3bd8d935d4c6ee7b9abf2cfb"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 30185,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/HK416/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__30185.module.luau",
+      "source_bytes": 11160,
+      "source_sha256": "6a1ee4b22843f0ab3a023e10bbac47f54115002c5e62d89b035cb82342298e43"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 30184,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/HK416/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__30184.module.luau",
+      "source_bytes": 2199,
+      "source_sha256": "05479fe5d49e77ac88bb7ad7b63b9af2afe19e1435a3c61879af8f0fe7ffc7b3"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 30191,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/M870/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__30191.module.luau",
+      "source_bytes": 9476,
+      "source_sha256": "8f18f1e37d7b23fe77ab2175c806402194055d26afbfd208eb9972fd69be6f1a"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 30190,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/M870/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__30190.module.luau",
+      "source_bytes": 2203,
+      "source_sha256": "6470db952d2c99b27196a0894ca7821f56ee468023beb30d9395f5f8216bbd1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 30181,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/MP5/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__30181.module.luau",
+      "source_bytes": 10921,
+      "source_sha256": "716895c95789ac2e1b2d95292225236ef215a620887d294e8928713cc16cd7d4"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 30182,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/MP5/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__30182.module.luau",
+      "source_bytes": 2175,
+      "source_sha256": "a900c6775f4bd60773f12622bc34e2670eda20b051e11474d8d7bf7b02ba12de"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 30194,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/R700/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__30194.module.luau",
+      "source_bytes": 10856,
+      "source_sha256": "8bc0d39a307aeef500d112a0e90b42a588e2e4f869f5fc81df463625793b2346"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 30193,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/R700/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__30193.module.luau",
+      "source_bytes": 2213,
+      "source_sha256": "e51bd00016c2aa950639497ad886744257c4cd0abc6df8f4422aadb07f713991"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 30188,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/USP/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__30188.module.luau",
+      "source_bytes": 9187,
+      "source_sha256": "49899425b6e5e52598ed7ac16056c06916799ddc62b3ebe3faf8a690984ad0eb"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 30187,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/WeaponTemplates/USP/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__30187.module.luau",
+      "source_bytes": 2175,
+      "source_sha256": "1871944861aabe1864321f60db80081e95f4ca7b1d3ab1936c607887d29c7da2"
+    },
+    {
+      "class": "Script",
+      "name": "ZombieWaveServer",
+      "referent": 30177,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponExpansion_Final_20261019/ZombieWaveServer",
+      "file": "exported-place/ServerStorage__26536/Script/ZombieWaveServer__30177.server.luau",
+      "source_bytes": 37813,
+      "source_sha256": "25db0a42e5e108f012d1085c1d6f2627ae5b56b681f8394ec623f862844ff086"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ACS_Framework_Before_BLACKWOOD_HUD",
+      "referent": 33051,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponHUD_Backup_20261021/ACS_Framework_Before_BLACKWOOD_HUD",
+      "file": "exported-place/ServerStorage__26536/LocalScript/ACS_Framework_Before_BLACKWOOD_HUD__33051.client.luau",
+      "source_bytes": 82071,
+      "source_sha256": "ffa87d6bf8167369431537498b1dc08bede4d51aa2c133be09cbd97e46c2fa05"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "WeaponCatalog_Before_BLACKWOOD_HUD",
+      "referent": 33052,
+      "data_model_path": "ServerStorage/BLACKWOOD_WeaponHUD_Backup_20261021/WeaponCatalog_Before_BLACKWOOD_HUD",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/WeaponCatalog_Before_BLACKWOOD_HUD__33052.module.luau",
+      "source_bytes": 2116,
+      "source_sha256": "8f8cd219e8b1882aba8f24dbf458229a43507fbc61c37f66a9646a51cccdb4c1"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BlasterClient",
+      "referent": 29874,
+      "data_model_path": "ServerStorage/LegacyWeaponAssets/AegisRifle_PreACS_Tool/BlasterClient",
+      "file": "exported-place/ServerStorage__26536/LocalScript/BlasterClient__29874.client.luau",
+      "source_bytes": 18987,
+      "source_sha256": "d104e89dd330bc70cfbbd4705524716d5a136ed67d5f77b977800390cf46fc02"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BlasterClient",
+      "referent": 29685,
+      "data_model_path": "ServerStorage/LegacyWeaponAssets/Blaster_PreACS_Tool/BlasterClient",
+      "file": "exported-place/ServerStorage__26536/LocalScript/BlasterClient__29685.client.luau",
+      "source_bytes": 18168,
+      "source_sha256": "d13d296e6a96e3acfb834ebcafea2688e2740b894b36dd8b116c0acf9de72dfe"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BlasterClient",
+      "referent": 29872,
+      "data_model_path": "ServerStorage/LegacyWeaponAssets/Blaster_PreACS_Tool_20261017/BlasterClient",
+      "file": "exported-place/ServerStorage__26536/LocalScript/BlasterClient__29872.client.luau",
+      "source_bytes": 18987,
+      "source_sha256": "d104e89dd330bc70cfbbd4705524716d5a136ed67d5f77b977800390cf46fc02"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 26598,
+      "data_model_path": "ServerStorage/WeaponTemplates/HK33/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__26598.module.luau",
+      "source_bytes": 11709,
+      "source_sha256": "9088a4c48e18b1b050e16f2c830d6a18f3284dde5b165ca98b56628451857fda"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 26597,
+      "data_model_path": "ServerStorage/WeaponTemplates/HK33/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__26597.module.luau",
+      "source_bytes": 2201,
+      "source_sha256": "1f6826e6cc577c63483ab0e6b6092e4b2de5e44a3bd8d935d4c6ee7b9abf2cfb"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 26586,
+      "data_model_path": "ServerStorage/WeaponTemplates/HK416/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__26586.module.luau",
+      "source_bytes": 11987,
+      "source_sha256": "fc8abec5a920a23ba93491eb89c0771bd28ef9f16b7583d576ef839ff5511306"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 26585,
+      "data_model_path": "ServerStorage/WeaponTemplates/HK416/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__26585.module.luau",
+      "source_bytes": 2199,
+      "source_sha256": "05479fe5d49e77ac88bb7ad7b63b9af2afe19e1435a3c61879af8f0fe7ffc7b3"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 26592,
+      "data_model_path": "ServerStorage/WeaponTemplates/M870/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__26592.module.luau",
+      "source_bytes": 10031,
+      "source_sha256": "3d85485a1dcb15fead1b76325640afc4d0b9db8d18007b08e88d70ae9ff8c378"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 26591,
+      "data_model_path": "ServerStorage/WeaponTemplates/M870/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__26591.module.luau",
+      "source_bytes": 2203,
+      "source_sha256": "6470db952d2c99b27196a0894ca7821f56ee468023beb30d9395f5f8216bbd1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 26582,
+      "data_model_path": "ServerStorage/WeaponTemplates/MP5/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__26582.module.luau",
+      "source_bytes": 11714,
+      "source_sha256": "bd629a53ec6486d09f0a67511bd9e1dcb8e9e61cf0f200ec025a1876f3b73776"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 26583,
+      "data_model_path": "ServerStorage/WeaponTemplates/MP5/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__26583.module.luau",
+      "source_bytes": 2175,
+      "source_sha256": "a900c6775f4bd60773f12622bc34e2670eda20b051e11474d8d7bf7b02ba12de"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 26595,
+      "data_model_path": "ServerStorage/WeaponTemplates/R700/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__26595.module.luau",
+      "source_bytes": 11615,
+      "source_sha256": "7606fc5fc0ebc3144d2948bf2959fc8f289a86af25ca1681eab31f9e0369389b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 26594,
+      "data_model_path": "ServerStorage/WeaponTemplates/R700/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__26594.module.luau",
+      "source_bytes": 2213,
+      "source_sha256": "e51bd00016c2aa950639497ad886744257c4cd0abc6df8f4422aadb07f713991"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 26589,
+      "data_model_path": "ServerStorage/WeaponTemplates/USP/ACS_Animations",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Animations__26589.module.luau",
+      "source_bytes": 9725,
+      "source_sha256": "3cb541aad9e694a4c9517eb49225e66271d7a3a24b7edef77f6cfb39b8d1443f"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 26588,
+      "data_model_path": "ServerStorage/WeaponTemplates/USP/ACS_Settings",
+      "file": "exported-place/ServerStorage__26536/ModuleScript/ACS_Settings__26588.module.luau",
+      "source_bytes": 2175,
+      "source_sha256": "1871944861aabe1864321f60db80081e95f4ca7b1d3ab1936c607887d29c7da2"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 24558,
+      "data_model_path": "StarterPlayer/M82A1/Tool/M82A1/ACS_Animations",
+      "file": "exported-place/StarterPlayer__24488/ModuleScript/ACS_Animations__24558.module.luau",
+      "source_bytes": 13695,
+      "source_sha256": "ff02435aa3a8e5f0993fa9c9879df45aa66ca46dfdc8b7c4decd37e059fe4591"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 24559,
+      "data_model_path": "StarterPlayer/M82A1/Tool/M82A1/ACS_Settings",
+      "file": "exported-place/StarterPlayer__24488/ModuleScript/ACS_Settings__24559.module.luau",
+      "source_bytes": 2214,
+      "source_sha256": "0f1912c55a05428662e314581182c56f68a54a43483ac41812a81581ce13b2ad"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ACS_Framework",
+      "referent": 24548,
+      "data_model_path": "StarterPlayer/StarterCharacterScripts/ACS_Client/ACS_Framework",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/ACS_Framework__24548.client.luau",
+      "source_bytes": 86610,
+      "source_sha256": "fb6b242459b9e9e5ea95185c32cde9374d5140abff940f9ad4c5115cbdae766d"
+    },
+    {
+      "class": "Script",
+      "name": "MedSys_Client",
+      "referent": 24514,
+      "data_model_path": "StarterPlayer/StarterCharacterScripts/ACS_Client/MedSys_Client",
+      "file": "exported-place/StarterPlayer__24488/Script/MedSys_Client__24514.server.luau",
+      "source_bytes": 2494,
+      "source_sha256": "f80edd7eb3e3f508cc78f9bd9593c6f8068a3a469dd16ef868e6169797b5e3af"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MedSys_FX",
+      "referent": 24508,
+      "data_model_path": "StarterPlayer/StarterCharacterScripts/ACS_Client/MedSys_FX",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/MedSys_FX__24508.client.luau",
+      "source_bytes": 6194,
+      "source_sha256": "d8f5565a38c375e9493e6d26c26201ccf09f4d2f039ad632f088cf82d2008953"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ACS_EventHandler",
+      "referent": 24499,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/ACS_EventHandler",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/ACS_EventHandler__24499.client.luau",
+      "source_bytes": 19464,
+      "source_sha256": "80546e9ca81d106c9bcc4040de713ab113b26caed5f9f2afe2ad3e77ea9ffcd9"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BLACKWOOD_BossSealCinematicClient",
+      "referent": 24503,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/BLACKWOOD_BossSealCinematicClient",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/BLACKWOOD_BossSealCinematicClient__24503.client.luau",
+      "source_bytes": 2588,
+      "source_sha256": "068f36ae8db43bef67317f29b7f1e4ba79b2ae45bf757ee6bf1d15e9f4638a9f"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BLACKWOOD_CommonInfectedAnimator",
+      "referent": 24505,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/BLACKWOOD_CommonInfectedAnimator",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/BLACKWOOD_CommonInfectedAnimator__24505.client.luau",
+      "source_bytes": 15846,
+      "source_sha256": "1085a21300b8315c3b926f144b5e7d909f0e976024fd880a58f6a04424bd5759"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BLACKWOOD_KingBossCinematicClient",
+      "referent": 24504,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/BLACKWOOD_KingBossCinematicClient",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/BLACKWOOD_KingBossCinematicClient__24504.client.luau",
+      "source_bytes": 10498,
+      "source_sha256": "16bd3ab88ad4b0e2d6aae42cf302678e1acac3d6ab6dccab5e0af7ececb0bfe5"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BLACKWOOD_TorcedorAnimator",
+      "referent": 24501,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/BLACKWOOD_TorcedorAnimator",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/BLACKWOOD_TorcedorAnimator__24501.client.luau",
+      "source_bytes": 18745,
+      "source_sha256": "f76db87b37e7af36e0b39cd34ccb21c7c9784eb4ca471b1e29ed1894e54a42da"
+    },
+    {
+      "class": "LocalScript",
+      "name": "BallisticsFX",
+      "referent": 24495,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/BallisticsFX",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/BallisticsFX__24495.client.luau",
+      "source_bytes": 6313,
+      "source_sha256": "c62bc9ad796bc73ea8a58485d0e1224f4891a9428b740ba07670a011e305715d"
+    },
+    {
+      "class": "LocalScript",
+      "name": "CODCombatPolish",
+      "referent": 24496,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/CODCombatPolish",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/CODCombatPolish__24496.client.luau",
+      "source_bytes": 5614,
+      "source_sha256": "e39de2333bc4f33abf86eab9db8cac195d3c1a749334af4df5f12d5a83e32183"
+    },
+    {
+      "class": "LocalScript",
+      "name": "CreatureCrosshair",
+      "referent": 24491,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/CreatureCrosshair",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/CreatureCrosshair__24491.client.luau",
+      "source_bytes": 1779,
+      "source_sha256": "63062124fdb5f374bcc4394dc0016765109a5058c61c90ca0ef64dc708d9bfbc"
+    },
+    {
+      "class": "LocalScript",
+      "name": "CreatureHUD",
+      "referent": 24490,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/CreatureHUD",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/CreatureHUD__24490.client.luau",
+      "source_bytes": 10172,
+      "source_sha256": "90196840f7df869fe7deecfbfd889f84a6a2ea00243e6649d3edf958363c6173"
+    },
+    {
+      "class": "LocalScript",
+      "name": "FPSFeedback",
+      "referent": 24493,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/FPSFeedback",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/FPSFeedback__24493.client.luau",
+      "source_bytes": 5895,
+      "source_sha256": "b89f75dd147d04cd6a9a69fd6b5ec49d851f9b3ef434bbca9e05fc6e61e9a33d"
+    },
+    {
+      "class": "LocalScript",
+      "name": "FPSMovementAnimation",
+      "referent": 24494,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/FPSMovementAnimation",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/FPSMovementAnimation__24494.client.luau",
+      "source_bytes": 2185,
+      "source_sha256": "5b6bddf1f7f325f5ce6b0131a7a922761c9fac305cd53b382c92d9a6d1821c7d"
+    },
+    {
+      "class": "LocalScript",
+      "name": "HobgoblinShopClient",
+      "referent": 24502,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/HobgoblinShopClient",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/HobgoblinShopClient__24502.client.luau",
+      "source_bytes": 94500,
+      "source_sha256": "7d1ac6cf87f614af1859542e469dc0d5721ef8c9ba25ee5e65778b326b15efa3"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenu",
+      "referent": 24500,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/MainMenu",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/MainMenu__24500.client.luau",
+      "source_bytes": 62194,
+      "source_sha256": "0fd6db1f06ca5830ef06b1b7ae537e6f99fa6b46b21da8f908b5040a651d63ea"
+    },
+    {
+      "class": "LocalScript",
+      "name": "MainMenuLegacy_Olive",
+      "referent": 24492,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/MainMenuLegacy_Olive",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/MainMenuLegacy_Olive__24492.client.luau",
+      "source_bytes": 26457,
+      "source_sha256": "0fd3e191d49845b2027631499ad3641849707a973d1dd020b8e25083565cb932"
+    },
+    {
+      "class": "LocalScript",
+      "name": "RbxCharacterSounds",
+      "referent": 24498,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/RbxCharacterSounds",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/RbxCharacterSounds__24498.client.luau",
+      "source_bytes": 10255,
+      "source_sha256": "226de0365b8297f4783ea081950ebab7874d42cb8b7c3e9d3e44eb25d939fd5f"
+    },
+    {
+      "class": "LocalScript",
+      "name": "ZombieModeHUD",
+      "referent": 24497,
+      "data_model_path": "StarterPlayer/StarterPlayerScripts/ZombieModeHUD",
+      "file": "exported-place/StarterPlayer__24488/LocalScript/ZombieModeHUD__24497.client.luau",
+      "source_bytes": 16363,
+      "source_sha256": "8f4654fbbea91f577579afaa8572a46366860715212a6e677fb045c3f90b658b"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "Suppressor",
+      "referent": 24664,
+      "data_model_path": "StarterPlayer/Suppressor",
+      "file": "exported-place/StarterPlayer__24488/ModuleScript/Suppressor__24664.module.luau",
+      "source_bytes": 1076,
+      "source_sha256": "9d716a3153cf459517b4860a4966a150e05d44754f9dd12f69326924ced1acff"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "READ ME",
+      "referent": 125,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/READ ME",
+      "file": "exported-place/Workspace__0/ModuleScript/READ ME__125.module.luau",
+      "source_bytes": 2733,
+      "source_sha256": "8dcc0cdff24e476cc1041dca77736f4d7a75320a680da3c0952f639e2262a6c9"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 103,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/Flashbang/ACS_Animations",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Animations__103.module.luau",
+      "source_bytes": 4099,
+      "source_sha256": "b6943dedc3ef0258440037e77016e5d49bdc90a7b596370ec4c06a1d1271aae0"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 102,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/Flashbang/ACS_Settings",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Settings__102.module.luau",
+      "source_bytes": 2145,
+      "source_sha256": "a7dae67d58c2f54d3e857e03a7fb3f1f7677de171c373ed48009cbd4113d82ff"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 106,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/HK33/ACS_Animations",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Animations__106.module.luau",
+      "source_bytes": 10916,
+      "source_sha256": "ffb3cbadfcc6e218d9ebe68a041cd876314b3fa21fc43367e045c0b1f958c545"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 105,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/HK33/ACS_Settings",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Settings__105.module.luau",
+      "source_bytes": 2201,
+      "source_sha256": "1f6826e6cc577c63483ab0e6b6092e4b2de5e44a3bd8d935d4c6ee7b9abf2cfb"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 109,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/HK416/ACS_Animations",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Animations__109.module.luau",
+      "source_bytes": 11160,
+      "source_sha256": "6a1ee4b22843f0ab3a023e10bbac47f54115002c5e62d89b035cb82342298e43"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 108,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/HK416/ACS_Settings",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Settings__108.module.luau",
+      "source_bytes": 2199,
+      "source_sha256": "05479fe5d49e77ac88bb7ad7b63b9af2afe19e1435a3c61879af8f0fe7ffc7b3"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 112,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/Knife/ACS_Animations",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Animations__112.module.luau",
+      "source_bytes": 4634,
+      "source_sha256": "0a317b0439d2232a8b39e29894a845567f1e693783db1b7f22f408dabb8fae57"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 111,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/Knife/ACS_Settings",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Settings__111.module.luau",
+      "source_bytes": 2138,
+      "source_sha256": "420002658e539063e66f4de4a7b8f89e11fb63062fa79abcd7664c92280489fe"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 115,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/M67/ACS_Animations",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Animations__115.module.luau",
+      "source_bytes": 4099,
+      "source_sha256": "b6943dedc3ef0258440037e77016e5d49bdc90a7b596370ec4c06a1d1271aae0"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 114,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/M67/ACS_Settings",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Settings__114.module.luau",
+      "source_bytes": 2145,
+      "source_sha256": "a7dae67d58c2f54d3e857e03a7fb3f1f7677de171c373ed48009cbd4113d82ff"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 118,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/M870/ACS_Animations",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Animations__118.module.luau",
+      "source_bytes": 9476,
+      "source_sha256": "8f18f1e37d7b23fe77ab2175c806402194055d26afbfd208eb9972fd69be6f1a"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 117,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/M870/ACS_Settings",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Settings__117.module.luau",
+      "source_bytes": 2203,
+      "source_sha256": "6470db952d2c99b27196a0894ca7821f56ee468023beb30d9395f5f8216bbd1d"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 121,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/MP5/ACS_Animations",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Animations__121.module.luau",
+      "source_bytes": 10921,
+      "source_sha256": "716895c95789ac2e1b2d95292225236ef215a620887d294e8928713cc16cd7d4"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 120,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/MP5/ACS_Settings",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Settings__120.module.luau",
+      "source_bytes": 2175,
+      "source_sha256": "a900c6775f4bd60773f12622bc34e2670eda20b051e11474d8d7bf7b02ba12de"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Animations",
+      "referent": 124,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/R700/ACS_Animations",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Animations__124.module.luau",
+      "source_bytes": 10856,
+      "source_sha256": "8bc0d39a307aeef500d112a0e90b42a588e2e4f869f5fc81df463625793b2346"
+    },
+    {
+      "class": "ModuleScript",
+      "name": "ACS_Settings",
+      "referent": 123,
+      "data_model_path": "Workspace/ACS 2.0.1 - Official Release/TOOLS/R700/ACS_Settings",
+      "file": "exported-place/Workspace__0/ModuleScript/ACS_Settings__123.module.luau",
+      "source_bytes": 2213,
+      "source_sha256": "e51bd00016c2aa950639497ad886744257c4cd0abc6df8f4422aadb07f713991"
+    },
+    {
+      "class": "Script",
+      "name": "FanFixer",
+      "referent": 12781,
+      "data_model_path": "Workspace/Abandoned House/56\" Dayton Marley Industrial Ceiling Fan/Fan/Motorset/FanFixer",
+      "file": "exported-place/Workspace__0/Script/FanFixer__12781.server.luau",
+      "source_bytes": 26,
+      "source_sha256": "ff874b5d63ae15f28ffcd58df8035525016c2822c53e6e50e5be3f199fd26ff9"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 12783,
+      "data_model_path": "Workspace/Abandoned House/56\" Dayton Marley Industrial Ceiling Fan/Fan/Motorset/Motor/Script",
+      "file": "exported-place/Workspace__0/Script/Script__12783.server.luau",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 12784,
+      "data_model_path": "Workspace/Abandoned House/56\" Dayton Marley Industrial Ceiling Fan/Fan/Motorset/Motor/Script",
+      "file": "exported-place/Workspace__0/Script/Script__12784.server.luau",
+      "source_bytes": 887,
+      "source_sha256": "166a5502981fe29b43123acf9fcadea19c5cf38d545086bb05df3adb7e78aeda"
+    },
+    {
+      "class": "Script",
+      "name": "WeldScript",
+      "referent": 12704,
+      "data_model_path": "Workspace/Abandoned House/56\" Dayton Marley Industrial Ceiling Fan/Fan/Motorset/WeldScript",
+      "file": "exported-place/Workspace__0/Script/WeldScript__12704.server.luau",
+      "source_bytes": 766,
+      "source_sha256": "fe79812028ae2417ecbc505570cc1c344ad54573f23eeb0aeaf60c28f50a2af8"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 12832,
+      "data_model_path": "Workspace/Abandoned House/56\" Dayton Marley Industrial Ceiling Fan/Regulator/Part/Script",
+      "file": "exported-place/Workspace__0/Script/Script__12832.server.luau",
+      "source_bytes": 1670,
+      "source_sha256": "e9c0a6d32de5a6c174ae9d8a2f33f337f248cbd9ff43ebee726aa37b430301f0"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 12835,
+      "data_model_path": "Workspace/Abandoned House/56\" Dayton Marley Industrial Ceiling Fan/Regulator/Part/Script",
+      "file": "exported-place/Workspace__0/Script/Script__12835.server.luau",
+      "source_bytes": 146,
+      "source_sha256": "81b8055c8cb6db574e15588551aeb750face172fe369ad81537f25d522f64102"
+    },
+    {
+      "class": "Script",
+      "name": "read me if you want-",
+      "referent": 13311,
+      "data_model_path": "Workspace/Abandoned House/D  I  R  T  Y/read me if you want-",
+      "file": "exported-place/Workspace__0/Script/read me if you want-__13311.server.luau",
+      "source_bytes": 94,
+      "source_sha256": "c544e15f8f91fc4a9d8c6d8c18c116106ae8ff4d1e44931ae15426b891385d15"
+    },
+    {
+      "class": "Script",
+      "name": "Controller",
+      "referent": 12913,
+      "data_model_path": "Workspace/Abandoned House/Old Kitchen Sink/Kitchen Sink with Garbage Disposal/Garbage Disposal/MotorUnit/Controller",
+      "file": "exported-place/Workspace__0/Script/Controller__12913.server.luau",
+      "source_bytes": 752,
+      "source_sha256": "cd17fec96d6b464d8b4314b2fc9a231334665437678206d7f6a80953ed0a29f6"
+    },
+    {
+      "class": "Script",
+      "name": "qPerfectionWeld",
+      "referent": 12914,
+      "data_model_path": "Workspace/Abandoned House/Old Kitchen Sink/Kitchen Sink with Garbage Disposal/Garbage Disposal/MotorUnit/qPerfectionWeld",
+      "file": "exported-place/Workspace__0/Script/qPerfectionWeld__12914.server.luau",
+      "source_bytes": 7047,
+      "source_sha256": "42400410d14921e2d72ed2abc9156ea15d0b66c5e1489893c17bfde41d8a719b"
+    },
+    {
+      "class": "Script",
+      "name": "KitchenSinkScript",
+      "referent": 12899,
+      "data_model_path": "Workspace/Abandoned House/Old Kitchen Sink/Kitchen Sink with Garbage Disposal/KitchenSinkScript",
+      "file": "exported-place/Workspace__0/Script/KitchenSinkScript__12899.server.luau",
+      "source_bytes": 4034,
+      "source_sha256": "9bae7ceefce7f65269c24b74865b265b22089eeb9b430dd115c4200fbe17fdd5"
+    },
+    {
+      "class": "Script",
+      "name": "Weld (Read)",
+      "referent": 12688,
+      "data_model_path": "Workspace/Abandoned House/Swinging Door/Door/Weld (Read)",
+      "file": "exported-place/Workspace__0/Script/Weld (Read)__12688.server.luau",
+      "source_bytes": 2332,
+      "source_sha256": "1e36c5f8e0de5692a77498d162c8f3053fbb11bb16f1b8cbdec0fe30710bedec"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 13295,
+      "data_model_path": "Workspace/Abandoned House/WORKING TV!/Model/Static/Script",
+      "file": "exported-place/Workspace__0/Script/Script__13295.server.luau",
+      "source_bytes": 233,
+      "source_sha256": "9e922cf6eeae0f1bf7aa4d7cc4aa028e450fd96179658deb49eea9080c619204"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 13299,
+      "data_model_path": "Workspace/Abandoned House/WORKING TV!/Model/Static/Static/Script",
+      "file": "exported-place/Workspace__0/Script/Script__13299.server.luau",
+      "source_bytes": 55,
+      "source_sha256": "407cdd92a7b4de391b9faad49249861f117c0b7e760ab5cab0c74c6646968364"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 13626,
+      "data_model_path": "Workspace/Campfire/Sphere/Script",
+      "file": "exported-place/Workspace__0/Script/Script__13626.server.luau",
+      "source_bytes": 60,
+      "source_sha256": "de17f8f5515f1b108a55c13f30d9ac8f1503523661fc4fe81fc55d7359de21e8"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 13633,
+      "data_model_path": "Workspace/Campfire/Sphere/Script",
+      "file": "exported-place/Workspace__0/Script/Script__13633.server.luau",
+      "source_bytes": 60,
+      "source_sha256": "de17f8f5515f1b108a55c13f30d9ac8f1503523661fc4fe81fc55d7359de21e8"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 13642,
+      "data_model_path": "Workspace/Campfire/Sphere/Script",
+      "file": "exported-place/Workspace__0/Script/Script__13642.server.luau",
+      "source_bytes": 60,
+      "source_sha256": "de17f8f5515f1b108a55c13f30d9ac8f1503523661fc4fe81fc55d7359de21e8"
+    },
+    {
+      "class": "Script",
+      "name": "Weld",
+      "referent": 13408,
+      "data_model_path": "Workspace/Dead solider with Blood/Soldier dead body/Soldier/HumanoidRootPart/Weld",
+      "file": "exported-place/Workspace__0/Script/Weld__13408.server.luau",
+      "source_bytes": 377,
+      "source_sha256": "88e7097efd96dea1f2d585123fd67e8946c478c507aa943414db87fcdf492653"
+    },
+    {
+      "class": "LocalScript",
+      "name": "LocalScript",
+      "referent": 18239,
+      "data_model_path": "Workspace/Folder/red barn/Model/Glow/LocalScript",
+      "file": "exported-place/Workspace__0/LocalScript/LocalScript__18239.client.luau",
+      "source_bytes": 275,
+      "source_sha256": "5ba71ad20cd250d4789a1a94435a1b08a2c60def449d8f8886dd97daff94623e"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 18236,
+      "data_model_path": "Workspace/Folder/red barn/Model/Glow/Script",
+      "file": "exported-place/Workspace__0/Script/Script__18236.server.luau",
+      "source_bytes": 763,
+      "source_sha256": "91ef045318e69b92b8e52a958142bf2c8d822aa70ff3b69a1f510b181efbd3d0"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 18240,
+      "data_model_path": "Workspace/Folder/red barn/Model/Glow/Script",
+      "file": "exported-place/Workspace__0/Script/Script__18240.server.luau",
+      "source_bytes": 292,
+      "source_sha256": "5ab4e4801daf29c00344e930686dbefb639258f73d50ac40820e30dc6038cc0e"
+    },
+    {
+      "class": "Script",
+      "name": "Hat Remover",
+      "referent": 17287,
+      "data_model_path": "Workspace/Forest/ACS - Helmet /Helmet/Giver/Hat Remover",
+      "file": "exported-place/Workspace__0/Script/Hat Remover__17287.server.luau",
+      "source_bytes": 199,
+      "source_sha256": "850404043aa6c137683e8bf17a60004191f3352c7d05e50137a6441e022cc3cd"
+    },
+    {
+      "class": "Script",
+      "name": "Head",
+      "referent": 17288,
+      "data_model_path": "Workspace/Forest/ACS - Helmet /Helmet/Giver/Head",
+      "file": "exported-place/Workspace__0/Script/Head__17288.server.luau",
+      "source_bytes": 1017,
+      "source_sha256": "2751a4e524dff15cf0d0b87d1ea7fb65af2c8d963ce7c1c5af0a9a1c72b22f4e"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 13954,
+      "data_model_path": "Workspace/Forest/Hawk_FlightPath01/Script",
+      "file": "exported-place/Workspace__0/Script/Script__13954.server.luau",
+      "source_bytes": 363,
+      "source_sha256": "cf4e56bff442e0767453f7e8557a41b1204ecadea3cdf55f8dab9e0b8c644819"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 14244,
+      "data_model_path": "Workspace/Forest/Hawk_FlightPath01/Script",
+      "file": "exported-place/Workspace__0/Script/Script__14244.server.luau",
+      "source_bytes": 363,
+      "source_sha256": "cf4e56bff442e0767453f7e8557a41b1204ecadea3cdf55f8dab9e0b8c644819"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 15700,
+      "data_model_path": "Workspace/Forest/Hawk_FlightPath01/Script",
+      "file": "exported-place/Workspace__0/Script/Script__15700.server.luau",
+      "source_bytes": 363,
+      "source_sha256": "cf4e56bff442e0767453f7e8557a41b1204ecadea3cdf55f8dab9e0b8c644819"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 16340,
+      "data_model_path": "Workspace/Forest/Hawk_FlightPath01/Script",
+      "file": "exported-place/Workspace__0/Script/Script__16340.server.luau",
+      "source_bytes": 363,
+      "source_sha256": "cf4e56bff442e0767453f7e8557a41b1204ecadea3cdf55f8dab9e0b8c644819"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 17155,
+      "data_model_path": "Workspace/Forest/Hawk_FlightPath01/Script",
+      "file": "exported-place/Workspace__0/Script/Script__17155.server.luau",
+      "source_bytes": 363,
+      "source_sha256": "cf4e56bff442e0767453f7e8557a41b1204ecadea3cdf55f8dab9e0b8c644819"
+    },
+    {
+      "class": "Script",
+      "name": "Moving Leaves",
+      "referent": 14494,
+      "data_model_path": "Workspace/Forest/Tree/Redwood_Trees_Snowy01_Leaf/Moving Leaves",
+      "file": "exported-place/Workspace__0/Script/Moving Leaves__14494.server.luau",
+      "source_bytes": 437,
+      "source_sha256": "3f913dab3d44e2d2485745c8404335359f2b37d55d0086c33afbdd3e5652046b"
+    },
+    {
+      "class": "Script",
+      "name": "Moving Leaves",
+      "referent": 14866,
+      "data_model_path": "Workspace/Forest/Tree/Redwood_Trees_Snowy01_Leaf/Moving Leaves",
+      "file": "exported-place/Workspace__0/Script/Moving Leaves__14866.server.luau",
+      "source_bytes": 437,
+      "source_sha256": "3f913dab3d44e2d2485745c8404335359f2b37d55d0086c33afbdd3e5652046b"
+    },
+    {
+      "class": "Script",
+      "name": "Moving Leaves",
+      "referent": 14946,
+      "data_model_path": "Workspace/Forest/Tree/Redwood_Trees_Snowy01_Leaf/Moving Leaves",
+      "file": "exported-place/Workspace__0/Script/Moving Leaves__14946.server.luau",
+      "source_bytes": 437,
+      "source_sha256": "3f913dab3d44e2d2485745c8404335359f2b37d55d0086c33afbdd3e5652046b"
+    },
+    {
+      "class": "Script",
+      "name": "Moving Leaves",
+      "referent": 15333,
+      "data_model_path": "Workspace/Forest/Tree/Redwood_Trees_Snowy01_Leaf/Moving Leaves",
+      "file": "exported-place/Workspace__0/Script/Moving Leaves__15333.server.luau",
+      "source_bytes": 437,
+      "source_sha256": "3f913dab3d44e2d2485745c8404335359f2b37d55d0086c33afbdd3e5652046b"
+    },
+    {
+      "class": "Script",
+      "name": "Moving Leaves",
+      "referent": 15814,
+      "data_model_path": "Workspace/Forest/Tree/Redwood_Trees_Snowy01_Leaf/Moving Leaves",
+      "file": "exported-place/Workspace__0/Script/Moving Leaves__15814.server.luau",
+      "source_bytes": 437,
+      "source_sha256": "3f913dab3d44e2d2485745c8404335359f2b37d55d0086c33afbdd3e5652046b"
+    },
+    {
+      "class": "Script",
+      "name": "Moving Leaves",
+      "referent": 16501,
+      "data_model_path": "Workspace/Forest/Tree/Redwood_Trees_Snowy01_Leaf/Moving Leaves",
+      "file": "exported-place/Workspace__0/Script/Moving Leaves__16501.server.luau",
+      "source_bytes": 437,
+      "source_sha256": "3f913dab3d44e2d2485745c8404335359f2b37d55d0086c33afbdd3e5652046b"
+    },
+    {
+      "class": "Script",
+      "name": "Moving Leaves",
+      "referent": 16545,
+      "data_model_path": "Workspace/Forest/Tree/Redwood_Trees_Snowy01_Leaf/Moving Leaves",
+      "file": "exported-place/Workspace__0/Script/Moving Leaves__16545.server.luau",
+      "source_bytes": 437,
+      "source_sha256": "3f913dab3d44e2d2485745c8404335359f2b37d55d0086c33afbdd3e5652046b"
+    },
+    {
+      "class": "Script",
+      "name": "Moving Leaves",
+      "referent": 17476,
+      "data_model_path": "Workspace/Forest/Tree/Redwood_Trees_Snowy01_Leaf/Moving Leaves",
+      "file": "exported-place/Workspace__0/Script/Moving Leaves__17476.server.luau",
+      "source_bytes": 437,
+      "source_sha256": "3f913dab3d44e2d2485745c8404335359f2b37d55d0086c33afbdd3e5652046b"
+    },
+    {
+      "class": "Script",
+      "name": "Moving Leaves",
+      "referent": 17733,
+      "data_model_path": "Workspace/Forest/Tree/Redwood_Trees_Snowy01_Leaf/Moving Leaves",
+      "file": "exported-place/Workspace__0/Script/Moving Leaves__17733.server.luau",
+      "source_bytes": 437,
+      "source_sha256": "3f913dab3d44e2d2485745c8404335359f2b37d55d0086c33afbdd3e5652046b"
+    },
+    {
+      "class": "Script",
+      "name": "Script",
+      "referent": 13616,
+      "data_model_path": "Workspace/Model/Model/Blades/Script",
+      "file": "exported-place/Workspace__0/Script/Script__13616.server.luau",
+      "source_bytes": 108,
+      "source_sha256": "d2c53badeccc082f59865a33426e5ebc0c0865aa1b9809f276ab04f0dc517a86"
+    },
+    {
+      "class": "Script",
+      "name": "Read me",
+      "referent": 585,
+      "data_model_path": "Workspace/ZombieModeMap/RuralFarm/Cemiterio/Read me",
+      "file": "exported-place/Workspace__0/Script/Read me__585.server.luau",
+      "source_bytes": 132,
+      "source_sha256": "766ce72afa9ceb864e3ef70cff56c32ce419426b4bb1ff970d453665280744bf"
+    },
+    {
+      "class": "Script",
+      "name": "Read me",
+      "referent": 2311,
+      "data_model_path": "Workspace/ZombieModeMap/RuralFarm/Cemiteriofinal/Read me",
+      "file": "exported-place/Workspace__0/Script/Read me__2311.server.luau",
+      "source_bytes": 132,
+      "source_sha256": "766ce72afa9ceb864e3ef70cff56c32ce419426b4bb1ff970d453665280744bf"
+    }
+  ]
+}
