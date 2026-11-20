@@ -9,6 +9,15 @@
 
 ## Registro de alterações
 
+### 2026-11-20 15:19 — Claude (chat)
+
+- Auditoria somente leitura do menu (Arsenal) e da loja (Hobgoblin) no Studio. Nenhum objeto do Place foi alterado.
+- Constatado que o Arsenal equipa armas e a loja vende; as duas leem catálogos diferentes (`BLACKWOOD_WeaponCatalog` e `BLACKWOOD_HobgoblinCatalog`) e mostram valores divergentes.
+- Constatado lixo no projeto: cerca de 16 pastas de backup em `ServerStorage` e o script desativado `StarterPlayerScripts.MainMenuLegacy_Olive`.
+- Novo documento `docs/18-auditoria-menu-loja.md` com tabelas, decisões propostas e pendências.
+- Nenhuma remoção feita. A remoção dos backups depende de aprovação explícita.
+- Branch `docs/auditoria-menu-loja`, a partir de `main`. O branch `fix/fonte-unica-armas` não foi alterado.
+
 ### 2026-11-20 14:47 — Claude (chat)
 
 - Leitura completa dos documentos 01 a 17 da pasta `docs/` (cópia local) e do clone do GitHub (commit `cd6382c`, 1º/11/2026).
