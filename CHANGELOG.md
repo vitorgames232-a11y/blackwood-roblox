@@ -17,6 +17,8 @@
 - Novo documento `docs/18-auditoria-menu-loja.md` com tabelas, decisões propostas e pendências.
 - Nenhuma remoção feita. A remoção dos backups depende de aprovação explícita.
 - Branch `docs/auditoria-menu-loja`, a partir de `main`. O branch `fix/fonte-unica-armas` não foi alterado.
+- Enviado ao GitHub: `docs/auditoria-menu-loja` (commit `8a4734b`).
+- Aplicada no Studio, nesta sessão, a fonte única da loja (`BLACKWOOD_HobgoblinCatalog` lendo `BLACKWOOD_WeaponCatalog`). Backup do catálogo anterior em `ServerStorage.BLACKWOOD_Backup_20261120_HobgoblinCatalog_AntesFonteUnica`. Dano, carregador, reserva e recarga das seis armas passaram a bater com o combate. Cadência mudou em MP5, HK416, HK33, USP e R700. Place não salvo; partida não testada.
 
 ### 2026-11-20 14:47 — Claude (chat)
 

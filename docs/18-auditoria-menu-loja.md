@@ -44,6 +44,15 @@ A correção já existe no branch `fix/fonte-unica-armas` (ver CHANGELOG, entrad
 
 ## Pendências
 
-- Aplicar a correção do branch `fix/fonte-unica-armas` no Studio e testar exibição e compra das seis armas.
+- Testar a loja em partida (Play): exibição e compra das seis armas.
 - Verificar se os preços da loja também precisam de rebalanceamento, porque a auditoria mediu dano, carregador e reserva, não preço.
 - Atualizar os documentos 01, 04, 05 e 08 com a divergência, quando a correção for aplicada.
+
+## Aplicação da fonte única (2026-11-20 15:2x — Claude (chat))
+
+- Aplicado no Studio, na sessão atual, o bloco de `fix/fonte-unica-armas` em `ReplicatedStorage.BLACKWOOD_HobgoblinCatalog`.
+- Cópia do catálogo anterior guardada em `ServerStorage.BLACKWOOD_Backup_20261120_HobgoblinCatalog_AntesFonteUnica` para reversão.
+- Conferido com um clone temporário do módulo (o `require` do módulo original estava em cache). Dano, carregador, reserva e recarga das seis armas passaram a bater com o combate.
+- Mudança de cadência (campo `FireRate`, derivado do intervalo de combate): MP5 800→750, HK416 700→667, HK33 650→750, USP 360→545, R700 48→60. M870 segue em 80.
+- O Place ainda não foi salvo. A mudança vale só nesta sessão do Studio até ser salva.
+- Não testado em partida (Play) nem na tela da loja.
