@@ -16,6 +16,11 @@
 - Nenhum documento de conteúdo foi alterado nesta entrada.
 - Divergências abertas: catálogos de arma duplicados (`WeaponCatalog` e `HobgoblinCatalog`); os documentos 01, 04, 05 e 08 ainda descrevem seis armas e a curva de inimigos anterior, enquanto o documento 17 adiciona 15 armas e três variantes de inimigo.
 
+### 2026-11-20 14:53 — Claude (chat)
+
+- Sincronização com o GitHub: os commits `f03642b` e `3a87d93` foram enviados para `main` (`cd6382c..3a87d93`). O push foi feito a partir do clone da nuvem, usando um bundle gerado na pasta local, porque o git da máquina local não tinha credenciais para o GitHub.
+- Pendências na pasta local: arquivos de trava em `.git` (`index.lock`, `HEAD.lock`, `maintenance.lock`) e o bundle `bw-sync-20261120.bundle`. A remoção depende de aprovação de exclusão na pasta.
+
 ## Não publicado
 
 ### Documentação
