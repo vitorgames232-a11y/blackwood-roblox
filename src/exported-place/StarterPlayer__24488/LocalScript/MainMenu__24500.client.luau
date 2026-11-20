@@ -482,7 +482,9 @@ local function enterArenaUI()
  UserInputService.MouseBehavior=Enum.MouseBehavior.LockCenter
  UserInputService.MouseIconEnabled=false
  pcall(function()
-  StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.Backpack,true)
+  -- BLACKWOOD 2.0 owns weapon selection through its temporary selector.
+  -- Keep Roblox's permanent Backpack hotbar hidden after leaving the menu.
+  StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.Backpack,false)
   StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.PlayerList,true)
  end)
 end

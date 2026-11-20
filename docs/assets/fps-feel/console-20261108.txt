@@ -1,0 +1,68 @@
+Workspace.Abandoned House.D  I  R  T  Y.read me if you want-:1: Incomplete statement: expected assignment or a function call
+TV script sucessfully operating
+ACS 2.0.1 - R6
+WaterRunningSound is not a valid member of Model "Workspace.Abandoned House.Old Kitchen Sink.Kitchen Sink with Garbage Disposal.Faucet"
+Stack Begin
+Script 'Workspace.Abandoned House.Old Kitchen Sink.Kitchen Sink with Garbage Disposal.KitchenSinkScript', Line 10
+Stack End
+[BLACKWOOD] HobgoblinMerchantServer pronto: sessões, compras, proteção e itens ativos.
+Switch is not a valid member of Model "Workspace.Abandoned House.Old Kitchen Sink"
+Stack Begin
+Script 'Workspace.Abandoned House.Old Kitchen Sink.Kitchen Sink with Garbage Disposal.Garbage Disposal.MotorUnit.Controller', Line 2
+Stack End
+DataStoreService: StudioAccessToApisNotAllowed: Studio access to APIs is not allowed. API: GetAsync, Data Store: ContainmentProfile_v1
+Containment profile load failed for 179413623 502: API Services rejected request with error. Error code: 7 Reason: Studio access to APIs is not allowed.
+cloud_319094400.Model.WeatherScript:35: attempt to call a nil value
+Stack Begin
+Script 'cloud_319094400.Model.WeatherScript', Line 35
+Stack End
+[ACS] Advanced Combat System
+cloud_319094400.Model.WeatherScript:35: attempt to call a nil value
+Stack Begin
+Script 'cloud_319094400.Model.WeatherScript', Line 35
+Stack End
+ConfigService: Config value not found for key "bw_spawn_interval_base".
+ConfigService: Config value not found for key "bw_boss_health_per_tier".
+ConfigService: Config value not found for key "bw_active_cap_per_ten".
+ConfigService: Config value not found for key "bw_boss_player_exponent".
+ConfigService: Config value not found for key "bw_boss_health_max_multiplier".
+ConfigService: Config value not found for key "bw_economy_boss_bonus_max".
+ConfigService: Config value not found for key "bw_special_ratio_wave".
+ConfigService: Config value not found for key "bw_boss_stagger_percent".
+ConfigService: Config value not found for key "bw_economy_combat_base".
+ConfigService: Config value not found for key "bw_boss_arena_radius".
+ConfigService: Config value not found for key "bw_economy_combat_sqrt".
+ConfigService: Config value not found for key "bw_boss_move_speed".
+ConfigService: Config value not found for key "bw_economy_common_threshold".
+ConfigService: Config value not found for key "bw_economy_wave_bonus_wave".
+ConfigService: Config value not found for key "bw_wave_count_base".
+ConfigService: Config value not found for key "bw_wave_count_sqrt".
+ConfigService: Config value not found for key "bw_economy_combat_linear".
+ConfigService: Config value not found for key "bw_boss_intro_duration".
+ConfigService: Config value not found for key "bw_wave_count_linear".
+ConfigService: Config value not found for key "bw_boss_move_speed_phase_two".
+ConfigService: Config value not found for key "bw_wave_player_exponent".
+ConfigService: Config value not found for key "bw_economy_wave_bonus_max".
+ConfigService: Config value not found for key "bw_spawn_interval_wave".
+ConfigService: Config value not found for key "bw_boss_player_scale".
+ConfigService: Config value not found for key "bw_economy_boss_token_share".
+ConfigService: Config value not found for key "bw_active_cap_player_sqrt".
+ConfigService: Config value not found for key "bw_economy_boss_threshold".
+ConfigService: Config value not found for key "bw_active_cap_max".
+ConfigService: Config value not found for key "bw_economy_boss_bonus_tier".
+ConfigService: Config value not found for key "bw_economy_boss_bonus_base".
+ConfigService: Config value not found for key "bw_boss_interval".
+ConfigService: Config value not found for key "bw_use_balanced_waves".
+ConfigService: Config value not found for key "bw_economy_wave_bonus_base".
+ConfigService: Config value not found for key "bw_economy_boss_combat_multiplier".
+ConfigService: Config value not found for key "bw_boss_stagger_cooldown".
+ConfigService: Config value not found for key "bw_spawn_interval_min".
+ConfigService: Config value not found for key "bw_wave_player_scale".
+ConfigService: Config value not found for key "bw_boss_attack_cooldown_phase_two".
+ConfigService: Config value not found for key "bw_special_ratio_base".
+ConfigService: Config value not found for key "bw_boss_attack_cooldown".
+ConfigService: Config value not found for key "bw_boss_health_base".
+ConfigService: Config value not found for key "bw_economy_finisher_share".
+ConfigService: Config value not found for key "bw_active_cap_base".
+ConfigService: Config value not found for key "bw_spawn_interval_player".
+ConfigService: Config value not found for key "bw_special_ratio_max".

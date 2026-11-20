@@ -1,0 +1,84 @@
+{
+  "FPSMovementAnimation": {
+    "enabled": false,
+    "length": 2185,
+    "adler32": 2643981332
+  },
+  "BLACKWOOD_KingBossCinematicClient": {
+    "enabled": true,
+    "length": 10674,
+    "adler32": 1469088439
+  },
+  "BLACKWOOD_CharacterSounds": {
+    "enabled": true,
+    "length": 10468,
+    "adler32": 342864512
+  },
+  "BLACKWOOD_WeaponInventoryClient": {
+    "enabled": true,
+    "length": 10802,
+    "adler32": 3096475915
+  },
+  "BLACKWOOD_FeelSettingsClient": {
+    "enabled": true,
+    "length": 6288,
+    "adler32": 3845348269
+  },
+  "ACS_Framework": {
+    "enabled": true,
+    "length": 94484,
+    "adler32": 3516769431
+  },
+  "RbxCharacterSounds": {
+    "enabled": false,
+    "length": 9908,
+    "adler32": 3328109353
+  },
+  "ACS_EventHandler": {
+    "enabled": true,
+    "length": 19616,
+    "adler32": 482612619
+  },
+  "BLACKWOOD_AudioMixClient": {
+    "enabled": true,
+    "length": 4116,
+    "adler32": 2579203948
+  },
+  "BLACKWOOD_CreatureAudioClient": {
+    "enabled": true,
+    "length": 3216,
+    "adler32": 3866906206
+  },
+  "BLACKWOOD_ContextAudioClient": {
+    "enabled": true,
+    "length": 2496,
+    "adler32": 2496423759
+  },
+  "testObjectsPresent": false,
+  "BLACKWOOD_CueAudioClient": {
+    "enabled": true,
+    "length": 3355,
+    "adler32": 711557946
+  },
+  "serverUnchanged": true,
+  "BLACKWOOD_FPSFeel": {
+    "enabled": false,
+    "length": 10687,
+    "adler32": 4025528607
+  },
+  "CreatureHUD": {
+    "enabled": true,
+    "length": 13211,
+    "adler32": 3934757208
+  },
+  "CODCombatPolish": {
+    "enabled": true,
+    "length": 5935,
+    "adler32": 125038995
+  },
+  "FPSFeedback": {
+    "enabled": true,
+    "length": 6710,
+    "adler32": 839186265
+  }
+}

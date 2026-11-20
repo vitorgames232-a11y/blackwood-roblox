@@ -1,5 +1,21 @@
 # Changelog
 
+## Convenção de registro
+
+- A documentação em `docs/` é a fonte de verdade do projeto.
+- Cada alteração registrada aqui leva data, hora (horário de São Paulo) e autor: `Claude (chat)` ou `Claude Code`.
+- Ao concluir uma etapa pedida, atualizar os documentos afetados e registrar a entrada antes de encerrar o trabalho.
+- Divergências entre a documentação e o Studio são registradas aqui e nos documentos, não corrigidas em silêncio.
+
+## Registro de alterações
+
+### 2026-11-20 14:47 — Claude (chat)
+
+- Leitura completa dos documentos 01 a 17 da pasta `docs/` (cópia local) e do clone do GitHub (commit `cd6382c`, 1º/11/2026).
+- Confirmado que o GitHub não contém os documentos 13 a 17, nem `src/`, `place/` e `checkpoints/`.
+- Nenhum documento de conteúdo foi alterado nesta entrada.
+- Divergências abertas: catálogos de arma duplicados (`WeaponCatalog` e `HobgoblinCatalog`); os documentos 01, 04, 05 e 08 ainda descrevem seis armas e a curva de inimigos anterior, enquanto o documento 17 adiciona 15 armas e três variantes de inimigo.
+
 ## Não publicado
 
 ### Documentação

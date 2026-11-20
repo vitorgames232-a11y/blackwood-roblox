@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-07",
+  "studio": "747dfc67-3368-4a28-be86-9d55e5a940ed",
+  "placeId": 105689939073306,
+  "checkpoint": "ServerStorage.BLACKWOOD_FPSFeel_Checkpoint_20261107_185318",
+  "scripts": {
+    "ACS_Framework": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterCharacterScripts.ACS_Client.ACS_Framework",
+      "class": "LocalScript",
+      "length": 94484
+    },
+    "RbxCharacterSounds": {
+      "enabled": false,
+      "path": "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds",
+      "class": "LocalScript",
+      "length": 9908
+    },
+    "ACS_EventHandler": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.ACS_EventHandler",
+      "class": "LocalScript",
+      "length": 19616
+    },
+    "FPSMovementAnimation": {
+      "enabled": false,
+      "path": "StarterPlayer.StarterPlayerScripts.FPSMovementAnimation",
+      "class": "LocalScript",
+      "length": 2185
+    },
+    "BLACKWOOD_CreatureAudioClient": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_CreatureAudioClient",
+      "class": "LocalScript",
+      "length": 3216
+    },
+    "CreatureHUD": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.CreatureHUD",
+      "class": "LocalScript",
+      "length": 13211
+    },
+    "BLACKWOOD_KingBossCinematicClient": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_KingBossCinematicClient",
+      "class": "LocalScript",
+      "length": 10674
+    },
+    "BLACKWOOD_FPSFeel": {
+      "class": "ModuleScript",
+      "path": "ReplicatedStorage.BLACKWOOD_FPSFeel",
+      "length": 10687
+    },
+    "BLACKWOOD_CueAudioClient": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_CueAudioClient",
+      "class": "LocalScript",
+      "length": 3355
+    },
+    "CODCombatPolish": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.CODCombatPolish",
+      "class": "LocalScript",
+      "length": 5935
+    },
+    "BLACKWOOD_CharacterSounds": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_CharacterSounds",
+      "class": "LocalScript",
+      "length": 10468
+    },
+    "BLACKWOOD_ContextAudioClient": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_ContextAudioClient",
+      "class": "LocalScript",
+      "length": 2496
+    },
+    "FPSFeedback": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.FPSFeedback",
+      "class": "LocalScript",
+      "length": 6710
+    },
+    "BLACKWOOD_AudioMixClient": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_AudioMixClient",
+      "class": "LocalScript",
+      "length": 4116
+    },
+    "BLACKWOOD_WeaponInventoryClient": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_WeaponInventoryClient",
+      "class": "LocalScript",
+      "length": 10802
+    },
+    "BLACKWOOD_FeelSettingsClient": {
+      "enabled": true,
+      "path": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_FeelSettingsClient",
+      "class": "LocalScript",
+      "length": 6288
+    }
+  },
+  "sounds": [
+    {
+      "name": "BreathExhale",
+      "volume": 0.10000000149011612,
+      "looped": false,
+      "asset": "rbxassetid://9113586280",
+      "attributes": {
+        "BW_SourceURL": "https://create.roblox.com/store/asset/9113586280",
+        "BW_Source": "Roblox Creator Store / ProSoundEffects, free"
+      }
+    },
+    {
+      "name": "FarmlandEvening",
+      "volume": 0.10000000149011612,
+      "looped": false,
+      "asset": "rbxassetid://9112777807",
+      "attributes": {
+        "BW_SourceURL": "https://create.roblox.com/store/asset/9112777807",
+        "BW_Source": "Roblox Creator Store / ProSoundEffects, free"
+      }
+    },
+    {
+      "name": "CreatureGroan",
+      "volume": 0.23999999463558197,
+      "looped": false,
+      "asset": "rbxassetid://9113987787",
+      "attributes": {
+        "BW_SourceURL": "https://create.roblox.com/store/asset/9113987787/Creature-Vocal-Huge-Groan-Spider-Screech-3-SFX",
+        "BW_Source": "Roblox Creator Store / ProSoundEffects, free"
+      }
+    },
+    {
+      "name": "SealChime",
+      "volume": 0.1599999964237213,
+      "looped": false,
+      "asset": "rbxassetid://5540424854",
+      "attributes": {
+        "BW_AudioCategory": "Supernatural",
+        "BW_Source": "Reused existing BLACKWOOD BossSealVFX.SealRoot.SealBreakSound; no new asset download"
+      }
+    }
+  ],
+  "verifiedDate": "2026-11-08"
+}

@@ -1,0 +1,130 @@
+{
+  "sounds": [
+    {
+      "path": "Workspace.ZombieModeMap.RuralFarm.Cemiterio.Theme",
+      "Volume": 1,
+      "SoundId": "rbxassetid://6671087664",
+      "Looped": true,
+      "Playing": false
+    },
+    {
+      "path": "Workspace.ZombieModeMap.RuralFarm.Cemiteriofinal.Theme",
+      "Volume": 1,
+      "SoundId": "rbxassetid://6671087664",
+      "Looped": true,
+      "Playing": false
+    },
+    {
+      "path": "SoundService.Footsteps.Marble",
+      "Volume": 0.30000001192092896,
+      "SoundId": "rbxassetid://424216234",
+      "Looped": true,
+      "Playing": false
+    },
+    {
+      "path": "ServerStorage.ACS_Quarantine.ACS 2.0.1 Official Release.ACS FootStep Sys.Ungroup in SoundService.Footsteps.Marble",
+      "Volume": 0.30000001192092896,
+      "SoundId": "rbxassetid://424216234",
+      "Looped": true,
+      "Playing": false
+    }
+  ],
+  "scripts": [
+    {
+      "name": "ACS_Framework",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterCharacterScripts.ACS_Client.ACS_Framework",
+        "OriginalClass": "LocalScript"
+      }
+    },
+    {
+      "name": "ACS_Server",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "ServerScriptService.ACS_Server",
+        "OriginalClass": "Script"
+      }
+    },
+    {
+      "name": "CreatureHUD",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterPlayerScripts.CreatureHUD",
+        "OriginalClass": "LocalScript"
+      }
+    },
+    {
+      "name": "FPSMovementAnimation",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterPlayerScripts.FPSMovementAnimation",
+        "OriginalClass": "LocalScript"
+      }
+    },
+    {
+      "name": "CODCombatPolish",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterPlayerScripts.CODCombatPolish",
+        "OriginalClass": "LocalScript"
+      }
+    },
+    {
+      "name": "BallisticsFX",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterPlayerScripts.BallisticsFX",
+        "OriginalClass": "LocalScript"
+      }
+    },
+    {
+      "name": "BLACKWOOD_WeaponInventoryClient",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_WeaponInventoryClient",
+        "OriginalClass": "LocalScript"
+      }
+    },
+    {
+      "name": "BLACKWOOD_CombatHUD",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_CombatHUD",
+        "OriginalClass": "LocalScript"
+      }
+    },
+    {
+      "name": "RbxCharacterSounds",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterPlayerScripts.RbxCharacterSounds",
+        "OriginalClass": "LocalScript"
+      }
+    },
+    {
+      "name": "BLACKWOOD_KingBossCinematicClient",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_KingBossCinematicClient",
+        "OriginalClass": "LocalScript"
+      }
+    },
+    {
+      "name": "ACS_EventHandler",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterPlayerScripts.ACS_EventHandler",
+        "OriginalClass": "LocalScript"
+      }
+    },
+    {
+      "name": "FPSFeedback",
+      "attributes": {
+        "OriginalEnabled": true,
+        "OriginalPath": "StarterPlayer.StarterPlayerScripts.FPSFeedback",
+        "OriginalClass": "LocalScript"
+      }
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "date": "2026-11-09",
+  "environment": "Roblox Studio, local Play, one real client",
+  "firearmInitial": [
+    {
+      "id": "MP7A2",
+      "damage": 33.4765625,
+      "afterShot": 39,
+      "afterReload": 40,
+      "reserveAfter": 119
+    },
+    {
+      "id": "STG44",
+      "shot": {
+        "ammo": 29,
+        "tool": "STG44",
+        "damage": 59.4765625
+      },
+      "reload": {
+        "ammo": 30,
+        "tool": "STG44",
+        "reserve": 89
+      }
+    },
+    {
+      "id": "MCX",
+      "shot": {
+        "ammo": 29,
+        "tool": "MCX",
+        "damage": 53.4765625
+      },
+      "reload": {
+        "ammo": 30,
+        "tool": "MCX",
+        "reserve": 89
+      }
+    },
+    {
+      "id": "HK417",
+      "shot": {
+        "ammo": 19,
+        "tool": "HK417",
+        "damage": 94.4765625
+      },
+      "reload": {
+        "ammo": 20,
+        "tool": "HK417",
+        "reserve": 79
+      }
+    },
+    {
+      "id": "MG42",
+      "shot": {
+        "ammo": 49,
+        "tool": "MG42",
+        "damage": 45.4765625
+      },
+      "reload": {
+        "ammo": 50,
+        "tool": "MG42",
+        "reserve": 149
+      }
+    },
+    {
+      "id": "M1911",
+      "shot": {
+        "ammo": 6,
+        "tool": "M1911",
+        "damage": 46.9609375
+      },
+      "reload": {
+        "ammo": 7,
+        "tool": "M1911",
+        "reserve": 41
+      }
+    },
+    {
+      "id": "Beretta92",
+      "shot": {
+        "ammo": 14,
+        "tool": "Beretta92",
+        "damage": 34.9609375
+      },
+      "reload": {
+        "ammo": 15,
+        "tool": "Beretta92",
+        "reserve": 74
+      }
+    },
+    {
+      "id": "Glock18C",
+      "shot": {
+        "ammo": 19,
+        "tool": "Glock18C",
+        "damage": 22.9609375
+      },
+      "reload": {
+        "ammo": 20,
+        "tool": "Glock18C",
+        "reserve": 99
+      }
+    },
+    {
+      "id": "Model36",
+      "shot": {
+        "ammo": 4,
+        "tool": "Model36",
+        "damage": 80.9609375
+      },
+      "reload": {
+        "ammo": 5,
+        "tool": "Model36",
+        "reserve": 29
+      }
+    },
+    {
+      "id": "DesertEagle",
+      "shot": {
+        "ammo": 7,
+        "tool": "DesertEagle",
+        "damage": 0
+      },
+      "reload": {
+        "ammo": 7,
+        "tool": "DesertEagle",
+        "reserve": 35
+      }
+    }
+  ],
+  "firearmAndMeleeRetest": [
+    {
+      "id": "Model36",
+      "result": {
+        "ammo": 4,
+        "tool": "Model36",
+        "damage": 81.6015625
+      },
+      "reload": {
+        "reserve": 29,
+        "ammo": 5
+      }
+    },
+    {
+      "id": "DesertEagle",
+      "result": {
+        "ammo": 6,
+        "tool": "DesertEagle",
+        "damage": 94.6015625
+      },
+      "reload": {
+        "reserve": 34,
+        "ammo": 7
+      }
+    },
+    {
+      "id": "Crowbar",
+      "result": {
+        "tool": "Crowbar",
+        "damage": 44
+      }
+    },
+    {
+      "id": "BaseballBat",
+      "result": {
+        "tool": "BaseballBat",
+        "damage": 50
+      }
+    },
+    {
+      "id": "Machete",
+      "result": {
+        "tool": "Machete",
+        "damage": 62
+      }
+    },
+    {
+      "id": "FireAxe",
+      "result": {
+        "tool": "FireAxe",
+        "damage": 90
+      }
+    },
+    {
+      "id": "Sledgehammer",
+      "result": {
+        "tool": "Sledgehammer",
+        "damage": 120
+      }
+    }
+  ],
+  "meleeFinalContactRetest": [
+    {
+      "id": "Sledgehammer",
+      "damage": 120,
+      "contactTiming": true
+    },
+    {
+      "id": "Crowbar",
+      "equipped": "Crowbar",
+      "damage": 44
+    },
+    {
+      "id": "BaseballBat",
+      "equipped": "BaseballBat",
+      "damage": 50
+    },
+    {
+      "id": "Machete",
+      "equipped": "Machete",
+      "damage": 62
+    },
+    {
+      "id": "FireAxe",
+      "equipped": "FireAxe",
+      "damage": 90
+    }
+  ],
+  "sourceIntegrity": {
+    "sourceLengthMismatches": [],
+    "files": 61
+  },
+  "shop": {
+    "startCredits": 2500,
+    "purchases": [
+      {
+        "id": "Sledgehammer",
+        "price": 1100,
+        "balance": 1400
+      },
+      {
+        "id": "M1911",
+        "price": 300,
+        "balance": 1100
+      }
+    ],
+    "duplicateRejected": "ITEM_JA_POSSUIDO",
+    "magazineOnMeleeRejected": "ARMA_INCOMPATIVEL",
+    "slots": [
+      "MP5",
+      "M1911",
+      "Sledgehammer"
+    ]
+  },
+  "pending": [
+    "real multiplayer",
+    "mobile",
+    "console",
+    "all weapons ADS in motion",
+    "long-session performance",
+    "all enchantments",
+    "persistent profile",
+    "death/downed/respawn combinations"
+  ]
+}

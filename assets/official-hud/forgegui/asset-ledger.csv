@@ -1,0 +1,10 @@
+role,local_file,forge_job_id,artifact_ref,source_reference,tool,status,dimensions,roblox_asset_id,notes
+compact_frame,01-universal-compact-frame.png,a00b2c2c-fa0a-41ef-9bc7-3978ee00726a,mcp-artifact:a00b2c2c-fa0a-41ef-9bc7-3978ee00726a:0,BLACKWOOD official HUD reference,ForgeGUI,imported,1942x809,89979851577463,"Credits, wave and threats"
+status_bar,02-status-bar-frame.png,95ae6912-3e3c-4bb5-b454-546ab4b9c495,mcp-artifact:95ae6912-3e3c-4bb5-b454-546ab4b9c495:0,BLACKWOOD official HUD reference,ForgeGUI,imported,1717x916,88699036787313,"Health and stamina rows"
+weapon_ammo_panel,03-weapon-ammo-panel.png,2caac692-9e4e-4877-892f-0b4e8893bf48,mcp-artifact:2caac692-9e4e-4877-892f-0b4e8893bf48:0,BLACKWOOD official HUD reference,ForgeGUI,imported,1960x802,119718408803404,"Lower-right weapon information"
+weapon_selector_card,04-weapon-selector-card.png,38f16f00-5f9a-4016-a45e-ded920b71dcf,mcp-artifact:38f16f00-5f9a-4016-a45e-ded920b71dcf:0,BLACKWOOD official HUD reference,ForgeGUI,imported,2098x750,123643462549483,"Temporary right-side selector"
+medkit_icon,05-medkit-icon.png,1dee0500-9e5e-412b-954a-afa61d704750,mcp-artifact:1dee0500-9e5e-412b-954a-afa61d704750:0,BLACKWOOD official HUD reference,ForgeGUI,imported,1254x1254,107202720230179,"Health/medical indicator"
+ammo_icon,,,BLACKWOOD official HUD reference,ForgeGUI,blocked_insufficient_credits,,,"Native fallback retained"
+grenade_quick_item_icon,,,BLACKWOOD official HUD reference,ForgeGUI,blocked_insufficient_credits,,,"Native fallback retained"
+occult_divider,,,BLACKWOOD official HUD reference,ForgeGUI,blocked_insufficient_credits,,,"Native fallback retained"
+

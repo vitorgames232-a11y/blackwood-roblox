@@ -163,7 +163,8 @@ function onChanged()
 	elseif (SKP_17.Value > 3500) and (SKP_18.Value < 200) and not SKP_15:GetAttribute("Collapsed") then -- YAY A MEDIC ARRIVED! =D
 		SKP_26:FireServer()
 		if not SKP_15:GetAttribute("Surrender") then
-			SKP_6:SetCoreGuiEnabled(Enum.CoreGuiType.Backpack,true)	
+			-- BLACKWOOD 2.0 uses its own temporary weapon selector.
+			SKP_6:SetCoreGuiEnabled(Enum.CoreGuiType.Backpack,false)	
 		end
 	end
 end
@@ -179,7 +180,7 @@ SKP_15:GetAttributeChangedSignal("Surrender"):Connect(function()
 		SKP_25:UnequipTools()
 		SKP_6:SetCoreGuiEnabled(Enum.CoreGuiType.Backpack,false)
 	else
-		SKP_6:SetCoreGuiEnabled(Enum.CoreGuiType.Backpack,true)
+		SKP_6:SetCoreGuiEnabled(Enum.CoreGuiType.Backpack,false)
 	end
 end)
 

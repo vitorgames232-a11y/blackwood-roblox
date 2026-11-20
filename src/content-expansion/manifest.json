@@ -1,0 +1,387 @@
+{
+  "date": "2026-11-09",
+  "studioId": "747dfc67-3368-4a28-be86-9d55e5a940ed",
+  "placeId": "105689939073306",
+  "files": [
+    {
+      "path": "ReplicatedStorage.BLACKWOOD_WeaponCatalog",
+      "kind": "live",
+      "file": "src/content-expansion/live/ReplicatedStorage__BLACKWOOD_WeaponCatalog.luau",
+      "bytes": 3681
+    },
+    {
+      "path": "ReplicatedStorage.BLACKWOOD_HobgoblinCatalog",
+      "kind": "live",
+      "file": "src/content-expansion/live/ReplicatedStorage__BLACKWOOD_HobgoblinCatalog.luau",
+      "bytes": 17353
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_BalanceConfig",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__BLACKWOOD_BalanceConfig.luau",
+      "bytes": 13936
+    },
+    {
+      "path": "ServerScriptService.BLACKWOOD_InventoryService",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerScriptService__BLACKWOOD_InventoryService.luau",
+      "bytes": 11851
+    },
+    {
+      "path": "ServerScriptService.ZombieWaveServer",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerScriptService__ZombieWaveServer.luau",
+      "bytes": 53847
+    },
+    {
+      "path": "ServerScriptService.PlayerDataServer",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerScriptService__PlayerDataServer.luau",
+      "bytes": 4993
+    },
+    {
+      "path": "ServerScriptService.BLACKWOOD_Hobgoblin.CombatService",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerScriptService__BLACKWOOD_Hobgoblin__CombatService.luau",
+      "bytes": 22413
+    },
+    {
+      "path": "ServerScriptService.BLACKWOOD_Hobgoblin.MerchantServer",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerScriptService__BLACKWOOD_Hobgoblin__MerchantServer.luau",
+      "bytes": 50537
+    },
+    {
+      "path": "StarterPlayer.StarterPlayerScripts.MainMenu",
+      "kind": "live",
+      "file": "src/content-expansion/live/StarterPlayer__StarterPlayerScripts__MainMenu.luau",
+      "bytes": 66219
+    },
+    {
+      "path": "ServerScriptService.ACS_Server",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerScriptService__ACS_Server.luau",
+      "bytes": 50820
+    },
+    {
+      "path": "ServerScriptService.CreatureShooterServer",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerScriptService__CreatureShooterServer.luau",
+      "bytes": 18064
+    },
+    {
+      "path": "StarterPlayer.StarterCharacterScripts.ACS_Client.ACS_Framework",
+      "kind": "live",
+      "file": "src/content-expansion/live/StarterPlayer__StarterCharacterScripts__ACS_Client__ACS_Framework.luau",
+      "bytes": 94866
+    },
+    {
+      "path": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_CombatHUD",
+      "kind": "live",
+      "file": "src/content-expansion/live/StarterPlayer__StarterPlayerScripts__BLACKWOOD_CombatHUD.luau",
+      "bytes": 46982
+    },
+    {
+      "path": "StarterPlayer.StarterPlayerScripts.HobgoblinShopClient",
+      "kind": "live",
+      "file": "src/content-expansion/live/StarterPlayer__StarterPlayerScripts__HobgoblinShopClient.luau",
+      "bytes": 94717
+    },
+    {
+      "path": "ReplicatedStorage.BLACKWOOD_ContentExpansion",
+      "kind": "live",
+      "file": "src/content-expansion/live/ReplicatedStorage__BLACKWOOD_ContentExpansion.luau",
+      "bytes": 4383
+    },
+    {
+      "path": "ServerScriptService.BLACKWOOD_AI.ExpansionEnemies",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerScriptService__BLACKWOOD_AI__ExpansionEnemies.luau",
+      "bytes": 3869
+    },
+    {
+      "path": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_ExpansionVFXClient",
+      "kind": "live",
+      "file": "src/content-expansion/live/StarterPlayer__StarterPlayerScripts__BLACKWOOD_ExpansionVFXClient.luau",
+      "bytes": 2497
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.MP7A2.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__MP7A2__ACS_Settings.luau",
+      "bytes": 3005
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.MP7A2.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__MP7A2__ACS_Animations.luau",
+      "bytes": 11987
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.STG44.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__STG44__ACS_Settings.luau",
+      "bytes": 3007
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.STG44.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__STG44__ACS_Animations.luau",
+      "bytes": 11987
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.MCX.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__MCX__ACS_Settings.luau",
+      "bytes": 2998
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.MCX.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__MCX__ACS_Animations.luau",
+      "bytes": 11987
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.HK417.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__HK417__ACS_Settings.luau",
+      "bytes": 3007
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.HK417.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__HK417__ACS_Animations.luau",
+      "bytes": 11987
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.MG42.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__MG42__ACS_Settings.luau",
+      "bytes": 3005
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.MG42.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__MG42__ACS_Animations.luau",
+      "bytes": 13058
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.M1911.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__M1911__ACS_Settings.luau",
+      "bytes": 2978
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.M1911.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__M1911__ACS_Animations.luau",
+      "bytes": 9725
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Beretta92.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Beretta92__ACS_Settings.luau",
+      "bytes": 2980
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Beretta92.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Beretta92__ACS_Animations.luau",
+      "bytes": 9725
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Glock18C.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Glock18C__ACS_Settings.luau",
+      "bytes": 2978
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Glock18C.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Glock18C__ACS_Animations.luau",
+      "bytes": 9725
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Model36.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Model36__ACS_Settings.luau",
+      "bytes": 2983
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Model36.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Model36__ACS_Animations.luau",
+      "bytes": 10794
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.DesertEagle.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__DesertEagle__ACS_Settings.luau",
+      "bytes": 2977
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.DesertEagle.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__DesertEagle__ACS_Animations.luau",
+      "bytes": 9725
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Crowbar.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Crowbar__ACS_Settings.luau",
+      "bytes": 2518
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Crowbar.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Crowbar__ACS_Animations.luau",
+      "bytes": 5604
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.BaseballBat.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__BaseballBat__ACS_Settings.luau",
+      "bytes": 2516
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.BaseballBat.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__BaseballBat__ACS_Animations.luau",
+      "bytes": 5604
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Machete.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Machete__ACS_Settings.luau",
+      "bytes": 2517
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Machete.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Machete__ACS_Animations.luau",
+      "bytes": 5603
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.FireAxe.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__FireAxe__ACS_Settings.luau",
+      "bytes": 2518
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.FireAxe.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__FireAxe__ACS_Animations.luau",
+      "bytes": 5604
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Sledgehammer.ACS_Settings",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Sledgehammer__ACS_Settings.luau",
+      "bytes": 2522
+    },
+    {
+      "path": "ServerStorage.WeaponTemplates.Sledgehammer.ACS_Animations",
+      "kind": "live",
+      "file": "src/content-expansion/live/ServerStorage__WeaponTemplates__Sledgehammer__ACS_Animations.luau",
+      "bytes": 5604
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.BLACKWOOD_WeaponCatalog",
+      "original": "ReplicatedStorage.BLACKWOOD_WeaponCatalog",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/ReplicatedStorage__BLACKWOOD_WeaponCatalog.luau",
+      "bytes": 2154
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.BLACKWOOD_HobgoblinCatalog",
+      "original": "ReplicatedStorage.BLACKWOOD_HobgoblinCatalog",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/ReplicatedStorage__BLACKWOOD_HobgoblinCatalog.luau",
+      "bytes": 16203
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.BLACKWOOD_BalanceConfig",
+      "original": "ServerStorage.BLACKWOOD_BalanceConfig",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/ServerStorage__BLACKWOOD_BalanceConfig.luau",
+      "bytes": 13256
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.BLACKWOOD_InventoryService",
+      "original": "ServerScriptService.BLACKWOOD_InventoryService",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/ServerScriptService__BLACKWOOD_InventoryService.luau",
+      "bytes": 11460
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.ZombieWaveServer",
+      "original": "ServerScriptService.ZombieWaveServer",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/ServerScriptService__ZombieWaveServer.luau",
+      "bytes": 53120
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.PlayerDataServer",
+      "original": "ServerScriptService.PlayerDataServer",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/ServerScriptService__PlayerDataServer.luau",
+      "bytes": 4993
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.CombatService",
+      "original": "ServerScriptService.BLACKWOOD_Hobgoblin.CombatService",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/ServerScriptService__BLACKWOOD_Hobgoblin__CombatService.luau",
+      "bytes": 22058
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.MerchantServer",
+      "original": "ServerScriptService.BLACKWOOD_Hobgoblin.MerchantServer",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/ServerScriptService__BLACKWOOD_Hobgoblin__MerchantServer.luau",
+      "bytes": 50146
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.MainMenu",
+      "original": "StarterPlayer.StarterPlayerScripts.MainMenu",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/StarterPlayer__StarterPlayerScripts__MainMenu.luau",
+      "bytes": 62381
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.ACS_Server",
+      "original": "ServerScriptService.ACS_Server",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/ServerScriptService__ACS_Server.luau",
+      "bytes": 50767
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.CreatureShooterServer",
+      "original": "ServerScriptService.CreatureShooterServer",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/ServerScriptService__CreatureShooterServer.luau",
+      "bytes": 17692
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.ACS_Framework_Expansion",
+      "original": "StarterPlayer.StarterCharacterScripts.ACS_Client.ACS_Framework",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/StarterPlayer__StarterCharacterScripts__ACS_Client__ACS_Framework.luau",
+      "bytes": 94482
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.BLACKWOOD_CombatHUD",
+      "original": "StarterPlayer.StarterPlayerScripts.BLACKWOOD_CombatHUD",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/StarterPlayer__StarterPlayerScripts__BLACKWOOD_CombatHUD.luau",
+      "bytes": 46303
+    },
+    {
+      "path": "ServerStorage.BLACKWOOD_Expansion_Checkpoint_20261108.HobgoblinShopClient",
+      "original": "StarterPlayer.StarterPlayerScripts.HobgoblinShopClient",
+      "kind": "checkpoint",
+      "file": "checkpoints/content-expansion-20261108/StarterPlayer__StarterPlayerScripts__HobgoblinShopClient.luau",
+      "bytes": 94490
+    }
+  ]
+}
