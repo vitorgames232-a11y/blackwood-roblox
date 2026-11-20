@@ -89,6 +89,19 @@ for _,id in Expansion.Order do
  local d=Expansion.Weapons[id]
  weapons[id]=table.freeze({DisplayName=d.title,Class=d.class,Slot=d.slot==1 and "Primary" or d.slot==2 and "Secondary" or "Melee",Caliber=d.caliber or "—",Damage=d.damage,FireRate=d.rpm or math.floor(60/d.cooldown),Range=d.range or (d.slot==2 and 80 or 160),Magazine=d.mag,Reserve=d.reserve,Recoil=d.slot==3 and 0 or math.floor((d.recoil or 1)*40),Reload=d.reload or 0})
 end
+-- Fonte única: dano, carregador, reserva, recarga e cadência das armas de fogo
+-- vêm do BLACKWOOD_WeaponCatalog, que é o que o combate realmente aplica.
+-- A loja só mantém classe, calibre, alcance e recuo, que não existem no catálogo de combate.
+local CombatWeapons = require(game.ReplicatedStorage:WaitForChild("BLACKWOOD_WeaponCatalog")).Weapons
+for _,id in ipairs({"MP5","HK416","HK33","M870","USP","R700"}) do
+	local shop = weapons[id]
+	local combat = CombatWeapons[id]
+	weapons[id] = table.freeze({
+		DisplayName = shop.DisplayName, Class = shop.Class, Slot = shop.Slot, Caliber = shop.Caliber,
+		Damage = combat.damage, FireRate = math.floor(60 / combat.interval + 0.5), Range = shop.Range,
+		Magazine = combat.mag, Reserve = combat.reserve, Recoil = shop.Recoil, Reload = combat.reloadTime,
+	})
+end
 Catalog.Weapons=table.freeze(weapons)
 
 local function weaponProduct(id, price, reputationLevel, order, description)
